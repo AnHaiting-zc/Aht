@@ -1,0 +1,12 @@
+part_id,visible_label,component_or_group,visual_evidence,information_role,confidence,notes
+P01,CAMERA,Camera system,Central camera body and detached components,Whole-object anchor,high,Main subject
+P02,LENS,Lens assembly,Large detached cylindrical optical lens with visible glass elements,Optical component,high,Specific lens model not identifiable
+P03,LENS MOUNT,Lens mount / attachment interface,Front opening and mounting interface on camera body,Mechanical interface,medium,Label appears near central body; exact small text limited
+P04,IMAGE SENSORS,Image sensor module,Separate rectangular electronic sensor illustrations at right,Image capture component,high,Exact sensor type and specifications not legible
+P05,VIEW FINDER,Viewfinder,Label and small camera-related visual reference,Viewing / composition component,medium,Small explanatory text not fully legible
+P06,MODE DIAL,Mode dial,Top camera dial shown with callout,User control,high,Mode names too small to fully transcribe
+P07,SHUTTER,Shutter,Dedicated shutter explanatory module and silhouette diagrams,Exposure control component,high,Exact speed scale not reliably readable
+P08,APERTURE,Aperture,Series of aperture-opening diagrams,Optical opening / exposure control,high,Exact f-number sequence not reliably readable
+P09,ISO,ISO setting,ISO knowledge module,Exposure sensitivity setting,high,Body text and values too small
+P10,WHITE BALANCE,White balance,Color temperature scale and lighting icons,Color temperature control,high,Some tick labels visible but not transcribed as exact values
+P11,EXPOSURE,Exposure,Bottom exposure band and explanatory panel,Combined exposure concept,high,No verified numerical dataset

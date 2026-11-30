@@ -1,0 +1,13 @@
+topic_id,section_title,visible_content,information_category,visual_form,confidence,limitations
+T01,HISTORY,"Camera Obscura; Daguerreotype; Calotype",Historical context,Small historical object illustrations and short text,high,Small descriptions not fully legible
+T02,HOW TO WORK,"Simplified camera / imaging mechanism illustrations",Mechanism explanation,Sequence-like small diagrams,medium,Exact caption text not fully legible
+T03,WHITE BALANCE,"Color temperature and light-source examples",Camera setting / color control,Scale with icons and color-coded marks,high,Not a statistical chart
+T04,MODE DIAL,"Camera mode dial",User interface / control,Callout to dial on central camera,high,Individual mode labels not fully legible
+T05,VIEW FINDER,"Viewfinder-related label and illustration",Component / function,Small callout and visual,medium,Small text partially unreadable
+T06,LENS,"Lens structure and optical illustration",Component explanation,Exploded lens and optical cross-section,high,No optical specification verified
+T07,IMAGE SENSORS,"Sensor modules",Component explanation,Two rectangular sensor illustrations,high,No sensor format or resolution verified
+T08,IMAGE QUALITY,"Image quality examples",Output / quality concept,Small image examples and explanatory text,medium,No measurable image-quality metric legible
+T09,ISO,"ISO",Exposure parameter,Text-and-icon module,high,Specific values and explanation not fully legible
+T10,SHUTTER,"Shutter",Exposure parameter / mechanism,Shutter silhouette diagrams,high,Specific shutter speeds not verified
+T11,APERTURE,"Aperture",Exposure parameter / optical mechanism,Variable aperture opening diagrams,high,Specific f-numbers not verified
+T12,EXPOSURE,"Exposure",Combined photography concept,Bottom horizontal explanatory panel,high,No verified exposure-value dataset
