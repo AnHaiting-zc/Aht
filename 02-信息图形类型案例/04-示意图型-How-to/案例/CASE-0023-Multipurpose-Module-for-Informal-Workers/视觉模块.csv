@@ -1,0 +1,14 @@
+module_id,position,module,information_role,visual_encoding,confidence,notes
+M01,top-left,Project title,Identifies the project,Large graffiti-like hand lettering in dark red and black,medium,Decorative project name is not reliably legible
+M02,top-center,Project subtitle,States target and design type,Red uppercase sans-serif text,high,Multipurpose Module for Informal Workers
+M03,top-background,Urban market context,Establishes site and social setting,Hand-drawn street perspective with buildings vehicles vendors and infrastructure,high,Text identifies Karwan Bazar
+M04,top-right,Resting problem vignette,Shows precarious sleeping conditions,Hand-drawn figures resting beside market edge plus explanatory text,high,Scenario is design framing not independent survey evidence
+M05,center-left,Module overall perspective,Shows main design object and scale,Red-brown modular volume with human scale figures,high,Primary visual anchor
+M06,center-right,Design rationale,Explains response to user needs,Compact text block with red heading and black body text,high,Includes safety cold hygiene and interaction concerns
+M07,right-middle,Structural frame and facade,Explains construction concept,Frame drawing and separated red-brown facade panels,high,MS Steel Frame; facade labels include Bamboo slits steel sheets CL sheets
+M08,right-middle-lower,Exploded axonometric,Explains assembly relationships,Separated components and exposed frame in axonometric view,high,Conceptual explanatory drawing not construction detail
+M09,left-lower,Site deployment and street activity,Shows module in urban context,Small perspectives of modules and hand-drawn people carts and street activity,medium,Exact site plan and location not provided
+M10,right-lower,Compressed portable module,Shows compact or folded state,Small side/elevation-like view with dimensions,high,Mechanism and deployment sequence not fully explained
+M11,right-lower,Plan view,Shows top-down spatial arrangement,Rectangular plan with dimensions and human figure,high,Not a complete architectural working drawing
+M12,bottom,Three use states,Explains temporal/function conversion,Three cutaway axonometric/interior views with people and activity labels,high,Night activity; day community resting zone; day mini shop
+M13,footer,Credits and identity,Attributes authorship and location,Small text on footer band,high,Nairit Roy Chowdhury; Sourav Purohit; Bangladesh; CLAYMIRE wordmark

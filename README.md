@@ -36,3 +36,5 @@
 - [CASE-0022｜Tea Culture & Mountain Map：茶主题山地地图与茶文化混合型信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0022-Tea-Culture-Mountain-Map-Mixed-Infographic/README.md)
 
 每个案例尽量保存分析、结构化清单、数据字典及来源记录；第三方图片未经许可不复制入库。
+
+- [CASE-0023｜Multipurpose Module for Informal Workers：面向非正规劳动者的多功能模块化休憩空间设计信息图](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0023-Multipurpose-Module-for-Informal-Workers/README.md)
