@@ -1,0 +1,13 @@
+unit_id,unit_type,visible_text_or_feature,visual_attributes,spatial_role,confidence,notes
+U01,text_fragment,"der erste Wiederklang","Large serif text; curved/diagonal placement",Prominent phrase in middle-left,medium,Visible fragment; surrounding text overlaps
+U02,text_fragment,"Wiederklang","Large serif word; rotated/curved orientation",Central visual anchor,medium,Appears more than once; full phrase context unclear
+U03,text_fragment,"Verklingen","Large serif word; rotated orientation",Upper-right/central text anchor,medium,Legibility partial; verify against higher-resolution original
+U04,text_fragment,"Gesang","Small serif text in curved lines",Part of upper/middle text paths,low,Partial recognition only
+U05,text_fragment,"Gedänge","Small serif text in curved lines",Part of upper/middle text paths,low,Partial recognition only
+U06,typographic_path,Upper branching curves,"Small black text following curved and intersecting paths",Upper composition,high,Multiple short curved text runs
+U07,typographic_path,Central looping curves,"Mixed-size text arranged along arcs and loops",Central composition,high,Paths create a flowing and interwoven structure
+U08,typographic_path,Vertical descending path,"Dense text follows a long near-vertical path",Central-to-lower composition,high,Forms a strong vertical axis
+U09,typographic_density,Lower dense cluster,"Large and small black text overlapping and clustering",Lower visual mass,high,High density creates strong visual weight
+U10,color,Monochrome black on white,"Black typography; white background",Entire image,high,No semantic color legend visible
+U11,negative_space,Large white open field,"Broad white margins and open left/lower areas",Surrounding composition,high,Negative space balances dense typography
+U12,global_form,Abstract organic silhouette,"Branching, curling and tapering text paths",Whole composition,medium,Do not infer a specific represented object

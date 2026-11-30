@@ -43,3 +43,4 @@
 - [CASE-0029｜Typographic Skyline：城市天际线式文字构成海报](./02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0029-Typographic-Skyline-Word-Cloud/README.md)
 
 每个案例尽量保存分析、结构化清单、数据字典及来源记录；第三方图片未经许可不复制入库。
+- [CASE-0030｜German Text Form：德文曲线文字构成实验](./02-信息图形类型案例/18-文字构成型-Typographic-Composition/案例/CASE-0030-German-Text-Form-Typographic-Composition/README.md)
