@@ -1,0 +1,12 @@
+event_id,year_or_period,visible_subject_or_description,visual_role,source_zone,confidence,notes
+T01,1817,"Freiherr Karl Friedrich Drais; Draisine / Laufmaschine",Early bicycle precursor,Main S-curve top,high,Text says Drais built his Draisine; detailed wording should be checked against high-resolution source
+T02,1821,"Lewis Gompertz; additional hand drive",Early propulsion development,Main S-curve left upper,medium,Short German text legible in part; precise mechanism description needs verification
+T03,1853,"Philipp Moritz Fischer; treadle/drive innovation",Pedal/drive development,Main S-curve left upper-middle,medium,Text mentions a Tretkurbel on the front wheel; exact translation needs review
+T04,1863,"Pierre Michaux; bicycles with large front wheel and cranks",Front-wheel crank development,Main S-curve right upper-middle,medium,Text mentions large front wheels and cranks; verify exact historical phrasing
+T05,1870,"James Starley; Ariel high-wheel bicycle",High-wheel bicycle,Main S-curve left middle,high,Text names Ariel and describes high front wheel
+T06,1885,"John Kemp Starley; Rover Safety Bicycle",Safety bicycle,Main S-curve left middle-lower,high,Text names Rover Safety Bicycle and says bicycle reached essentially its modern form
+T07,1896,"Designers experiment with new positions; lower center of gravity",Frame/position development,Main S-curve right middle,medium,Exact wording and attribution unclear
+T08,1903,"First Tour de France; long-distance race context",Sport/cycling history,Main S-curve right lower-middle,high,Text says first Tour de France took place; other technical detail small
+T09,1963,"Bonanzarad as precursor of BMX-Rads",BMX-related design development,Main S-curve left lower,medium,Text mentions Bonanzarad and later BMX; exact sentence needs verification
+T10,1974,"BMX / mountain-bike related development",Modern bicycle category,Main S-curve lower middle,medium,Short text mentions California, Joe Breeze, Charles Kelly and Gary Fisher; precise wording small
+T11,2008,"Damjan Zabovnik; aerodynamic recumbent / streamlined vehicle",Aerodynamic bicycle concept,Main S-curve lower-right,medium,Text appears to describe a streamlined vehicle and a speed record; exact claim needs external verification

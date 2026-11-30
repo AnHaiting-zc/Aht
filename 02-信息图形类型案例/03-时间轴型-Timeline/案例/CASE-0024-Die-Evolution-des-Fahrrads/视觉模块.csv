@@ -1,0 +1,9 @@
+module_id,zone,module,content,information_role,visual_encoding,confidence
+M01,Top-left,Title and introduction,Die Evolution des Fahrrads plus short German introduction,Topic framing,Large black high-contrast serif typography,high
+M02,Top-right,First timeline event,1817 Draisine illustration and explanatory text,Chronology anchor,Large year label plus green bicycle illustration and callout,high
+M03,Upper-middle,Main S-shaped timeline,Chronological bicycle forms and year labels from 1821 onward,Main narrative spine,Wide pale-gray three-dimensional ribbon with alternating year labels,high
+M04,Left and right margins,Event annotations,Short descriptions attached to years,Historical explanation,Small German sans-serif text and thin connector rules,medium
+M05,Lower-middle,Later bicycle forms,1896 to 2008 examples including modern bicycle concepts,Product evolution,Individual perspective illustrations placed along ribbon,medium
+M06,Lower section,Innovationen,Horizontal strip of innovation years icons and compact text,Secondary chronological summary,Small bicycle/technology pictograms with year columns,high
+M07,Bottom,Historische Marken,Brand names and years,Brand catalog,Compact typographic directory,medium
+M08,Right sidebar,Chapter marker 03 and Thema Technik,Section navigation and topic label,Large numeral and small cyclist illustration,high

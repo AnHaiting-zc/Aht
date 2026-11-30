@@ -1,0 +1,13 @@
+innovation_id,year,visible_description_or_topic,visual_form,confidence,notes
+I01,1817,"Draisine; wooden running machine; speed around 15 km/h mentioned",Icon plus short paragraph,medium,Text and small image; exact wording should be checked
+I02,1853,"First real bicycle with pedals mentioned; Philipp Moritz Fischer named",Icon plus short paragraph,medium,Historical claim transcribed from infographic, not independently verified
+I03,1867,"English and French inventors; front-wheel drive / pedal development",Icon plus short paragraph,low,Small German text; wording needs high-resolution confirmation
+I04,1867,"First special tire / development node",Icon plus short paragraph,low,Two separate 1867 labels appear; exact event distinction unclear
+I05,1869,"Radkonstruction / larger wheels; 1.30 m front wheel diameter and speed detail",Icon plus short paragraph,low,Small text; numerical and technical details need verification
+I06,1870,"Franzose André Guilmet; chainless bicycle / Kettenantrieb",Icon plus short paragraph,medium,Text names André Guilmet; exact technical statement needs verification
+I07,1875,"English firm; safety bicycle / Fahradlampe (as visually legible)",Icon plus short paragraph,low,Text appears to mention a bicycle lamp; OCR/transcription uncertain
+I08,1885,"Front wheel becomes smaller; chain drive and rear-wheel drive",Icon plus short paragraph,medium,Text describes front wheel shrinking and rear-wheel drive
+I09,1888,"Scottish veterinarian John Boyd Dunlop; pneumatic tire",Icon plus short paragraph,high,Text identifies Dunlop and pneumatic tire
+I10,1928,"First chain gear / gear-shifting system mentioned",Icon plus short paragraph,medium,Text appears to mention first chain gear; verify exact wording
+I11,1976,"German company Kettler; aluminum bicycle frame",Icon plus short paragraph,medium,Text describes aluminum frame and Kettler
+I12,2008,"Modern bicycle / aerodynamic development",Icon plus short paragraph,low,Small text; align with main timeline after source verification

@@ -1,0 +1,14 @@
+brand_name,year,visible_text,confidence,notes
+OPEL,1863,"OPEL 1863",high,Legible in bottom brand directory
+MARS,1873,"MARS 1873",medium,Legible but small
+ADLER,1880,"ADLER 1880",high,Legible
+BREN... ,1870,"BREN... 1870",low,Brand name is clipped/too small; preserve partial reading only
+PAT(R)IA,1898,"PATRIA 1898",medium,Appears as PATRIA; verify spelling
+ST...GER,1898,"ST...GER 1898",low,Brand name partly unclear
+MIFA,1907,"MIFA 1907",high,Legible
+W...RA,1914,"W...RA 1914",low,Brand name partly unclear
+RIXE,1922,"RIXE 1922",high,Legible
+KAL...FF,1919,"KALKHOFF 1919",medium,Appears as KALKHOFF; verify from high-resolution image
+RABENEICK,1930,"RABENEICK 1930",low,Possible spelling ambiguity; do not normalize without original
+SCHAUFF,1932,"SCHAUFF 1932",medium,Legible in part
+KETTLER,1949,"KETTLER 1949",high,Legible
