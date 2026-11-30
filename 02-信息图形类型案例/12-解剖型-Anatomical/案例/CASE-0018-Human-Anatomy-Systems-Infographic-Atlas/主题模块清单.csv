@@ -1,0 +1,14 @@
+module_id,visual_position,visible_topic,topic_group,visible_visual_elements,confidence,notes
+M01,top-left,Face and sensory organs,Head and sensory systems,Face profile and small diagrams of eye ear nose mouth regions,medium,Small labels are unreadable; topic inferred from visible anatomy
+M02,top-center,Eye and facial structures,Head and sensory systems,Eye cross-section and face profile with callouts,medium,Exact Spanish title not legible
+M03,top-right,Brain and nervous system,Neural systems,Brain illustration neuron-like forms and dark blue panel,high,Exact wording of title needs high-resolution source
+M04,upper-middle-left,Lungs and respiratory system,Respiratory system,Lung and airway diagrams with body placement graphics,high,Spanish heading begins with Los pulmones
+M05,upper-middle-center,Heart and digestive/abdominal organs,Circulatory and digestive systems,Heart blood-vessel illustration and abdominal organ diagrams,medium,Panel boundaries and exact title are not fully legible
+M06,upper-middle-right,Heart and digestive system,Circulatory and digestive systems,Human body silhouette with heart and digestive organs plus callouts,medium,Exact heading partially legible
+M07,middle-left,Hand touch and sensory structures,Upper limb and sensory systems,Hand anatomy and local tissue/nerve diagrams,medium,Spanish heading appears to mention La mano and tacto
+M08,middle-center,Reproductive system,Reproductive system,Reproductive organ diagrams and circular explanatory callouts,high,Spanish heading includes reproductor
+M09,middle-right,Circulation and blood vessels,Circulatory system,Vessel cross-sections and circulation-related diagrams,medium,Exact heading partially legible
+M10,lower-left,Foot and related structures,Lower limb and sensory/motor systems,Foot anatomy diagrams and body/nerve illustrations,medium,Exact heading partly legible
+M11,lower-center,Muscles and foot,Musculoskeletal system,Muscle fibers and foot/ankle anatomy on blue panel,high,Spanish heading includes Los músculos and el pie
+M12,bottom-center-right,Skeletal system and bones,Musculoskeletal system,Skeleton/body silhouette and bone/joint imagery,high,Spanish heading includes Sistema óseo
+M13,throughout,Human body overview and organ placement,Whole-body reference,Full or partial human silhouettes used to locate organ systems,high,Repeated across montage

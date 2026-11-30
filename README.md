@@ -29,5 +29,6 @@
 - [CASE-0015｜A cup of curly insecuritea：卷发偏见与身份认同调查信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0015-A-Cup-of-Curly-Insecuritea/README.md)
 - [CASE-0016｜Time Management：时间管理与效率主题五模块信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0016-Time-Management-Productivity-Infographic/README.md)
 - [CASE-0017｜When sleeping counts：睡眠健康与马来西亚睡眠状况混合型信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0017-When-Sleeping-Counts-Sleep-Health-Infographic/README.md)
+- [CASE-0018｜Human Anatomy Systems：人体解剖与器官系统图谱式信息图](./02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0018-Human-Anatomy-Systems-Infographic-Atlas/README.md)
 
-每个案例尽量保存分析、结构化CSV、数据字典及来源记录；第三方图片未经许可不复制入库。
+每个案例尽量保存分析、结构化清单、数据字典及来源记录；第三方图片未经许可不复制入库。
