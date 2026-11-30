@@ -1,0 +1,14 @@
+data_id,section,metric,value,unit,category_or_label,visual_form,source_as_printed,denominator_status,notes
+D01,Sleep status,Enough sleep,47,percent,Enough sleep,Pie chart,Not individually mapped,Unknown,Three pie segments sum to 100%
+D02,Sleep status,Not sure,33,percent,Not sure,Pie chart,Not individually mapped,Unknown,Original chart label retained
+D03,Sleep status,Not enough sleep,20,percent,Not enough sleep,Pie chart,Not individually mapped,Unknown,Three pie segments sum to 100%
+D04,Sleep patterns,Average sleep duration,6.3,hours per night,Malaysians,Statistic card,Not individually mapped,Unknown,Image states average
+D05,Sleep patterns,Recommended sleep duration,7-9,hours per night,Recommended duration,Statistic card,World Sleep Society listed overall,Not individually mapped,Presented as recommendation not observed statistic
+D06,Sleep patterns,Trouble sleeping,9,out of 10,Malaysians,Statistic card,Not individually mapped,Unknown,Original wording says Malaysians have trouble sleeping
+D07,Sleep patterns,Naturally able to fall asleep,5,out of 10,People,Statistic card,Not individually mapped,Unknown,Population and question wording not specified
+D08,Sleep patterns,Rely on media stimulus,35,percent,TV radio and gadgets,Statistic card,Not individually mapped,Unknown,Image says rely on media stimulus to fall asleep
+D09,Sleep patterns,Take more than 30 minutes to fall asleep,4,out of 10,People,Statistic card,Not individually mapped,Unknown,Image contrasts usual 10-20 minutes
+D10,Sleep hindrances,Stress anxiety and depression,52,percent,Reason category,Icon percentage,Not individually mapped,Unknown,Multiple response status unknown
+D11,Sleep hindrances,Unhealthy lifestyle and sleep habits,34,percent,Reason category,Icon percentage,Not individually mapped,Unknown,Multiple response status unknown
+D12,Sleep hindrances,Ambience issues,26,percent,Reason category,Icon percentage,Not individually mapped,Unknown,Multiple response status unknown
+D13,Sleep hindrances,Spending too much time on gadgets,25,percent,Reason category,Icon percentage,Not individually mapped,Unknown,Multiple response status unknown

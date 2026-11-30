@@ -1,0 +1,10 @@
+module_id,order,module_title,content_type,visible_elements,visual_encoding,information_role,notes
+M01,1,When sleeping counts,Title and theme,Large black title and World Sleep Day theme sentence,Large bold typography on pale blue panel,Introduce topic,Theme text includes Better Sleep Better Life Better Planet
+M02,2,Sleep status,Pie chart,Sleeping woman illustration and pie chart with 47 33 and 20 percent labels,Sector angle and color,Main quantitative overview,No sample size or survey date shown
+M03,3,Sleep patterns,Statistic cards,6.3 hours 7-9 hours 9 out of 10 5 in 10 35 percent 4 out of 10,Large bold numerals and yellow panel,Compare independent sleep metrics,Metrics have different definitions and denominators
+M04,4,Lack of sleep leads to,Numbered explanatory list,Two text columns with numbered statements,Red panel and numbered yellow markers,Explain consequences claimed by source graphic,Not a quantified causal model
+M05,5,Reasons that hinder sleep,Icon percentage cluster,Sleeping person illustration and four red/blue circular icons with percentages,Icon plus percentage labels,Present possible sleep hindrances,Percentages sum to 157 percent; response format unspecified
+M06,6,How to get a good night's sleep,Advice icon grid,Eight circular line icons with short advice captions,Blue panel and repeated circular icon containers,Action guidance,Text captions transcribed in text file
+M07,7,Avoid,Negative advice list,Short bullet list of conditions and behaviors to avoid,Text column with bullets,Action guidance,No evidence grading or citations per item
+M08,8,Credits and sources,Attribution,Compiled by KEE KAR MUN; Sources Statista The Sleep Disorder Society Malaysia World Sleep Society; Star logo,Small footer text,Source attribution,Individual metric-to-source mapping absent
+M09,9,Supporting illustration,Illustration,Person sleeping in bed and person resting in bed,Flat vector cartoon illustration,Humanize health topic,Illustrative not data-bearing
