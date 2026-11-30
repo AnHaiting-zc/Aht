@@ -1,0 +1,16 @@
+module_id,zone,module,content,information_role,visual_encoding,confidence
+M01,Top-left,Popularity section,US Baby Name "Anne" Popularity with years 1880 1890 1900 1910,Quantitative popularity cue,Four vertical bars with labels 14% 16% 20% 34%,medium
+M02,Top-left-center,Global reach text,Over 50 million copies and at least 36 languages,Reach claim,Short text block and emphasized number 36,medium
+M03,Top-right,Anne in Korea,Cosmetics Fashion Exhibition and Korea popularity context,Regional cultural dissemination,Three small images with orange subheads,high
+M04,Top-right,Animation survey,Which animation series do you want to watch again?,Audience preference,Donut chart,low
+M05,Upper-left-middle,Who is Anne?,Introductory character interpretation,Section title and paragraph,high
+M06,Left-middle,Persona of the writer,Maud's personal experience and Anne,Thematic interpretation,Archival-style grayscale author image,medium
+M07,Left-lower,ADHD,Fictional-character interpretation in infographic,Thematic interpretation,Character image and short text,high
+M08,Left-lower-middle,Feminist,Anne's upbringing and independence,Thematic interpretation,Group image and short text,high
+M09,Left-bottom-middle,Heroine of Romance,Anne and Gilbert relationship,Thematic interpretation,Romantic couple image and short text,high
+M10,Center,Dear Anne,Title and introductory story paragraph,Main theme framing,Large serif headline with rust-red Anne word,high
+M11,Center-lower,Anne collage,Composite portrait using multiple live-action and animated portrayals,Central visual anchor,Large red-haired portrait assembled from rectangular image panels,high
+M12,Right-middle,Anne we met before,Adaptation entries from 1919 to 2017,Chronological adaptation catalog,Vertical filmstrip with thumbnails and year labels,high
+M13,Bottom-left,Campaign to save Anne,Renewal petition narrative,Advocacy and fan activity,Text block with orange heading,high
+M14,Bottom-center,Petition growth,Renewal Petition Growth of Canceled Netflix Shows,Time trend,Small line/area chart,low
+M15,Bottom-right,Why we love Anne?,Quotes and reasons for affection,Emotional conclusion,Circular quote badges with portraits and captions,medium

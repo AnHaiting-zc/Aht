@@ -39,3 +39,5 @@
 
 - [CASE-0023｜Multipurpose Module for Informal Workers：面向非正规劳动者的多功能模块化休憩空间设计信息图](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0023-Multipurpose-Module-for-Informal-Workers/README.md)
 - [CASE-0024｜Die Evolution des Fahrrads：自行车演变史时间轴信息图](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0024-Die-Evolution-des-Fahrrads/README.md)
+
+- [CASE-0025｜Dear Anne：绿山墙的安妮文化影响与跨媒介改编混合型信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0025-Dear-Anne-Anne-of-Green-Gables-Cultural-Infographic/README.md)

@@ -1,0 +1,9 @@
+dataset_id,section,chart_type,visible_variable,year_or_category,visible_value,unit_or_format,source_as_printed,confidence,interpretation_limit
+D01,The most beloved girl in the world,vertical_bar,US Baby Name "Anne" popularity,1880,14,%,Social Security Administration,medium,Percent sign visible; denominator and exact measure are not specified
+D02,The most beloved girl in the world,vertical_bar,US Baby Name "Anne" popularity,1890,16,%,Social Security Administration,medium,Percent sign visible; denominator and exact measure are not specified
+D03,The most beloved girl in the world,vertical_bar,US Baby Name "Anne" popularity,1900,20,%,Social Security Administration,medium,Percent sign visible; denominator and exact measure are not specified
+D04,The most beloved girl in the world,vertical_bar,US Baby Name "Anne" popularity,1910,34,%,Social Security Administration,medium,Percent sign visible; denominator and exact measure are not specified
+D05,Anne in Korea,donut_chart,Which animation series do you want to watch again?,Akage no Anne,not_legible,not_legible,Survey from Nate.com,low,Chart segments and labels are too small to transcribe reliably
+D06,Campaign to save Anne,mini_trend_chart,Renewal Petition Growth of Canceled Netflix Shows,time_series,trend_only,not_legible,Anne Nation,low,Trend shape visible but axis values and exact dates are not legible
+D07,Global reach,text_metric,Anne of Green Gables copies sold,total,over 50 million,copies,not_legible,medium,Text claim printed beside top-left chart; not independently verified
+D08,Global reach,text_metric,Translation languages,total,at least 36,languages,not_legible,medium,Text claim printed beside top-left chart; not independently verified
