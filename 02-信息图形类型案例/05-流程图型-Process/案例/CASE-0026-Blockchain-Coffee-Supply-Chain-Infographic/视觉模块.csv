@@ -1,0 +1,14 @@
+module_id,zone,module,content,information_role,visual_encoding,confidence
+M01,Top-left,Main title,How blockchain is bringing transparency and sustainability to the coffee industry,Topic framing,Large multi-line dark text,high
+M02,Top-right,Introductory paragraph,From farm to cup supply-chain complexity and blockchain tracking rationale,Context and value proposition,Compact paragraph text,high
+M03,Center,Large coffee cup,Cup of coffee as the central consumer object and visual metaphor,Visual anchor,Large three-dimensional cup with coffee surface,high
+M04,Upper-center-left,Roaster,Roasting and blending different varieties and grades,Process stage,Isometric miniature platform and packaged beans,high
+M05,Left-middle,Roaster scene,Roasting equipment and operator,Action illustration,Isometric scene connected by road,high
+M06,Left-lower,Shipper,Shipping processed beans in containers to markets,Process stage,Truck/container and pallet scene,high
+M07,Bottom-left,Processor,Processing coffee cherries into raw green beans,Process stage,Processing machinery and workers,high
+M08,Bottom-right,Farmer,Harvesting coffee cherries and uploading data,Process stage,Isometric coffee plants and workers,high
+M09,Right-middle,Consumer,Package QR code and coffee journey lookup,Consumer interaction,Smartphone / package display and retail scene,high
+M10,Upper-right,Contributor,Mobile app connection between consumers and coffee-growing regions,Supplementary engagement,Phone interface and person illustration,high
+M11,Across-stages,Route path,Continuous road-like connector between process platforms,Sequence navigation,Dark road with dashed lane marking,high
+M12,Bottom-left,Farmer Connect logo,Project / brand attribution,Brand identity,White logo and wordmark,high
+M13,Bottom-right,IBM logo,Brand identity,Brand identity,White corporate wordmark,high

@@ -1,0 +1,7 @@
+stage_id,sequence,stage_name,role,visible_action,product_state_or_output,blockchain_or_data_note,flow_status,confidence
+S01,1,Farmer,Farmer / grower,"Harvest coffee cherries; upload counterparty ID and bean variety to blockchain",Harvested coffee cherries and origin/variety-related information,"Counterparty ID and bean variety are explicitly named",main_supply_chain,high
+S02,2,Processor,Processor,"Pulp, wash and sort coffee cherries; remove protective hulls",Raw green bean,"No further specific data fields are listed",main_supply_chain,high
+S03,3,Shipper,Shipper,"Load processed beans into shipping containers and send across the ocean to markets",Coffee beans in shipping containers / in transit,"No specific shipment data fields are listed",main_supply_chain,high
+S04,4,Roaster,Roaster,"Roast beans; blend different varieties and grades to optimize flavor and cost",Roasted and blended coffee,"No specific roasting data fields are listed",main_supply_chain,high
+S05,5,Consumer,Consumer,"Scan the QR code stamped on each package to view the coffee journey",Packaged coffee and consumer-facing traceability view,"QR code is the consumer access point described in the infographic",main_supply_chain_end,high
+S06,,Contributor,Consumer engagement participant,"Use a mobile app to feel closer to coffee farmers and their surrounding region",Consumer engagement / connection,"Mobile application is mentioned; exact data and workflow are not detailed",supplementary_engagement_touchpoint,medium

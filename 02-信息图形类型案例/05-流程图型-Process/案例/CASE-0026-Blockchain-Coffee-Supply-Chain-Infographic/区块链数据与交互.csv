@@ -1,0 +1,6 @@
+interaction_id,actor_or_stage,information_or_interface,action_or_function,where_shown,evidence_level,limitations
+I01,Farmer,"Counterparty ID",Uploaded to blockchain,Farmer stage,explicit,No field schema or validation method shown
+I02,Farmer,"Bean variety",Uploaded to blockchain,Farmer stage,explicit,No variety taxonomy or identifier standard shown
+I03,Supply chain overall,Stage records / coffee journey,Blockchain is presented as a way to automate processes and track beans as they move through the supply chain,Top explanatory paragraph,described_mechanism,No ledger architecture update permissions or audit results shown
+I04,Consumer,QR code on each package,Scan to see the coffee journey,Consumer stage,explicit,Actual coverage and content of the QR destination are not independently verified
+I05,Contributor,Mobile app,Connect consumers more closely with coffee farmers and their surrounding region,Contributor stage,explicit,App name data collected and interaction sequence are not shown
