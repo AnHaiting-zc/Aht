@@ -29,15 +29,14 @@
 - [CASE-0015｜A cup of curly insecuritea：卷发偏见与身份认同调查信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0015-A-Cup-of-Curly-Insecuritea/README.md)
 - [CASE-0016｜Time Management：时间管理与效率主题五模块信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0016-Time-Management-Productivity-Infographic/README.md)
 - [CASE-0017｜When sleeping counts：睡眠健康与马来西亚睡眠状况混合型信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0017-When-Sleeping-Counts-Sleep-Health-Infographic/README.md)
-- [CASE-0018｜Human Anatomy Systems：人体解剖与器官系统图谱式信息图](./02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0018-Human-Anatomy-Systems-Infographic-Atlas/README.md)
+- [CASE-0018｜Human Anatomy Systems：人体解剖与器官系统图谱式信息图](./02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0018-Human-Anatomy-Systems-Infographic/README.md)
 - [CASE-0019｜妙方止咳：传统中医止咳知识与方剂说明信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0019-Miao-Fang-Zhi-Ke-Traditional-Chinese-Medicine-Cough-Infographic/README.md)
 - [CASE-0020｜Illustrated Graphic Designer Resume：插画式平面设计师视觉简历](./02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0020-Illustrated-Graphic-Designer-Visual-Resume/README.md)
 - [CASE-0021｜Editorial Collage Graphic Designer Resume：拼贴编辑风格设计师视觉简历](./02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0021-Editorial-Collage-Graphic-Designer-Resume/README.md)
 - [CASE-0022｜Tea Culture & Mountain Map：茶主题山地地图与茶文化混合型信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0022-Tea-Culture-Mountain-Map-Mixed-Infographic/README.md)
-
-每个案例尽量保存分析、结构化清单、数据字典及来源记录；第三方图片未经许可不复制入库。
-
 - [CASE-0023｜Multipurpose Module for Informal Workers：面向非正规劳动者的多功能模块化休憩空间设计信息图](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0023-Multipurpose-Module-for-Informal-Workers/README.md)
 - [CASE-0024｜Die Evolution des Fahrrads：自行车演变史时间轴信息图](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0024-Die-Evolution-des-Fahrrads/README.md)
-
 - [CASE-0025｜Dear Anne：绿山墙的安妮文化影响与跨媒介改编混合型信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0025-Dear-Anne-Anne-of-Green-Gables-Cultural-Infographic/README.md)
+- [CASE-0026｜How blockchain is bringing transparency and sustainability to the coffee industry：区块链咖啡供应链流程信息图](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0026-Blockchain-Coffee-Supply-Chain-Infographic/README.md)
+
+每个案例尽量保存分析、结构化清单、数据字典及来源记录；第三方图片未经许可不复制入库。
