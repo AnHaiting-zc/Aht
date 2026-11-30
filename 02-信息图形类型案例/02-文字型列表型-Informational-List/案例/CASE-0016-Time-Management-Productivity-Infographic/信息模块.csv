@@ -1,0 +1,6 @@
+module_id,order,title,theme_direction,text_status,main_illustration,visual_location,notes
+M01,1,Time Management,时间管理总主题,正文不可可靠辨认,大型粉色计时器与人物,顶部桃橙色分区,模块标题可辨
+M02,2,Your Main Goals,主要目标,正文不可可靠辨认,飞镖靶飞镖与商务人物,第二条橄榄绿分区,模块标题可辨
+M03,3,Concentration,专注力,正文不可可靠辨认,大型蓝色书本或笔记本与人物,第三条淡蓝色分区,模块标题可辨
+M04,4,You Need Coffee,咖啡与精力补给主题,正文不可可靠辨认,咖啡杯脑部图案蒸汽与人物,第四条深蓝色分区,仅记录图面标题不作为健康建议
+M05,5,Your Estimates,估算或预估,正文不可可靠辨认,大型沙漏纸飞机与人物,底部粉色分区,按可见标题转录

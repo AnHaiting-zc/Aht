@@ -1,0 +1,12 @@
+element_id,element_type,location,visible_description,possible_visual_function,confidence,notes
+V01,QR code,左上角,白色二维码图形,外部信息入口,可见但内容未知,未解码
+V02,Typography,顶部至底部,粗重圆润无衬线大标题与编号1至5,建立主题层级与分区导航,高,正文极小不可辨
+V03,Color bands,全画面,桃橙色橄榄绿淡蓝色深钴蓝色亮粉色五条横向色带,分隔五个模块并形成整体节奏,高,
+V04,Illustration,模块1,大型粉色计时器和微缩人物,时间管理隐喻,高,
+V05,Illustration,模块2,飞镖靶飞镖和商务人物,目标设定隐喻,高,
+V06,Illustration,模块3,大型蓝色书本或笔记本及人物,专注学习或工作隐喻,中,物件具体用途未见文字确认
+V07,Illustration,模块4,咖啡杯脑部图案蒸汽和人物,咖啡与精力联想,高,
+V08,Illustration,模块5,沙漏纸飞机和人物,时间流逝或预估隐喻,高,
+V09,Microchart,模块1与模块2之间附近,无标签竖向条形图样式图形,装饰或辅助视觉,低,无坐标轴刻度图例或数值
+V10,Microchart,模块5附近,无标签面积或折线图样式图形及色块,装饰或辅助视觉,低,无坐标轴刻度图例或数值
+V11,Decoration,各分区,星芒运动线阴影云朵几何色块,增强空间感与动势,高,
