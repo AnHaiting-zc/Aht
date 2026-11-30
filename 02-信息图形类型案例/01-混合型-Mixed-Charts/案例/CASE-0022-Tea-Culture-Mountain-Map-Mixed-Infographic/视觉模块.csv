@@ -1,0 +1,7 @@
+module_id,position,module,content_role,visual_encoding,confidence,limitations
+M01,left-rail,Tea and botanical image catalog,Displays grouped leaf/tea imagery,Repeated botanical images with captions and small numeric callouts,medium,Species and classification basis unclear
+M02,center-upper,Mountain map/terrain illustration,Provides natural-geographic context,Large hand-drawn landform silhouette and contour-like lines with surrounding annotations,medium,Place name and map scale unreadable
+M03,center-middle,Tea ceremony still life,Creates thematic focal point,Teapot cup vessel bamboo and woven mat in colored illustration,high,Illustrative not measured data
+M04,right-rail,Metric and information cards,Provides summary facts or indicators,Circular badges icons numbers and compact text,low,Labels and units unreadable
+M05,bottom-upper,Multi-series trend chart,Shows possible temporal or sequential comparison,Overlaid filled areas multiple lines and point markers,medium,Axis labels and legend unreadable
+M06,bottom-lower,Explanatory text blocks,Adds contextual descriptions,Multiple narrow editorial text columns,medium,Exact text cannot be transcribed

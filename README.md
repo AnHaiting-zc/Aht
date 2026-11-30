@@ -33,5 +33,6 @@
 - [CASE-0019｜妙方止咳：传统中医止咳知识与方剂说明信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0019-Miao-Fang-Zhi-Ke-Traditional-Chinese-Medicine-Cough-Infographic/README.md)
 - [CASE-0020｜Illustrated Graphic Designer Resume：插画式平面设计师视觉简历](./02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0020-Illustrated-Graphic-Designer-Visual-Resume/README.md)
 - [CASE-0021｜Editorial Collage Graphic Designer Resume：拼贴编辑风格设计师视觉简历](./02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0021-Editorial-Collage-Graphic-Designer-Resume/README.md)
+- [CASE-0022｜Tea Culture & Mountain Map：茶主题山地地图与茶文化混合型信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0022-Tea-Culture-Mountain-Map-Mixed-Infographic/README.md)
 
 每个案例尽量保存分析、结构化清单、数据字典及来源记录；第三方图片未经许可不复制入库。

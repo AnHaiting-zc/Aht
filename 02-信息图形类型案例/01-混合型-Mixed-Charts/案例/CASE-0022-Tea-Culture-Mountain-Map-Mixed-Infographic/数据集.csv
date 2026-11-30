@@ -1,0 +1,7 @@
+field_id,visual_location,field_or_chart,visible_form,semantic_status,readability,notes
+D01,center-top,Mountain terrain/map illustration,Irregular landform silhouette with contour-like linework,Map or terrain-style visual,medium,Specific location and map accuracy unverified
+D02,left-column,Tea or plant image groups,Multiple botanical/leaf images arranged vertically,Catalog-like visual grouping,medium,Exact species and grouping criterion unreadable
+D03,center-middle,Tea scene illustration,Teapot teacup vessel bamboo and bamboo mat,Thematic illustration,high,Not a statistical chart
+D04,right-column,Metric cards and badges,Small numerals circular badges icons and text,Indicator summary modules,low,Metric names units and values cannot be reliably transcribed
+D05,bottom,Multi-series area and line chart,Multiple colored filled areas lines and point markers,Trend/comparison chart form,medium,Axes legend units period and values unreadable
+D06,bottom-footer,Explanatory text columns,Several compact text blocks,Explanatory editorial text,low,Text too small to transcribe reliably
