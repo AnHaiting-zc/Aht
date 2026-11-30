@@ -1,0 +1,9 @@
+nutrient_id,nutrient_name,value,unit,basis_status,notes
+N01,Calories,105,calories,计量基准未确认,图面标注
+N02,Protein,1.3,g,计量基准未确认,图面标注
+N03,Vitamin C,10.3,mg,计量基准未确认,图面标注
+N04,Magnesium,31.9,mg,计量基准未确认,图面标注
+N05,Fibre,3.1,g,计量基准未确认,图面标注
+N06,Potassium,422,mg,计量基准未确认,图面标注
+N07,Sugars,14.4,mg,单位待核对,图面读作14.4mg sugars；不擅自改写
+N08,Carbohydrate,27,g,计量基准未确认,图面标注

@@ -1,0 +1,13 @@
+module_id,visual_order,module_title,location,content_type,information_role,visual_form
+M01,1,Banana Business,左上,产业数据,香蕉生产与生产国比较,地图＋柱状图
+M02,2,5 Common Bananas Sold in Singapore,右上,品种目录,五种常见香蕉,品种插画＋短文
+M03,3,10 Health Benefits,左侧上部,益处清单,十项健康益处,图标阵列
+M04,4,Banana Peel,左侧中部,用途清单,果皮占比与五种用途,数字强调＋图标卡片
+M05,5,Banana Leaves,中央偏左,植物部位,香蕉叶说明,插画＋引导线
+M06,6,Banana Flower,中央偏下,植物部位,香蕉花说明,插画＋引导线
+M07,7,Banana Stem,中央偏下,植物部位,香蕉茎说明,插画＋引导线
+M08,8,Nutrition Facts,主视觉周围,营养信息,营养数值,圆形数值徽章
+M09,9,Did You Know?,左下,趣味事实,香蕉相关事实,短文清单
+M10,10,When to Eat a Banana?,底部左侧,阶段比较,五个成熟阶段,形态序列
+M11,11,Banana Art & Fashion,底部中部,文化案例,艺术与时尚案例,作品图像＋说明
+M12,12,Banana Food,右下,食品目录,香蕉食品及背景,食物照片＋短文

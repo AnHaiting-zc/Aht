@@ -1,0 +1,6 @@
+stage_id,visual_order,stage_name,visual_description,displayed_note,source_status
+R01,1,Underripe,绿色／未熟,A great source of prebiotics for gut health,图面可辨
+R02,2,Barely ripe,浅绿至黄色,High fibre and lower in sugar,图面可辨
+R03,3,Ripe,黄色,High antioxidant levels and good fibre content,图面可辨
+R04,4,Very ripe,带斑点的熟香蕉,Lowest vitamin and mineral content,图面可辨；小字待核对
+R05,5,Overripe,深色／过熟,Highest sugar and lowest fibre content,图面可辨
