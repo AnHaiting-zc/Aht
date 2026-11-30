@@ -1,0 +1,9 @@
+module_id,position,heading,content_role,visual_elements,confidence,privacy_note
+M01,top-left,Portrait collage,Personal visual identity,Photographic portrait with flowers color shapes clouds butterfly and botanical decoration,high,Do not identify photographed person
+M02,top-right,Hello and profile,Professional introduction,Large sans-serif greeting plus script-style name and paragraph,high,Name and profile text not reproduced verbatim
+M03,upper-middle,Contact information,Contact fields,One rounded horizontal container with birthday phone and email icons,high,Field types only; exact values omitted
+M04,middle,Work Education,Education history,Horizontal timeline with date labels and two study-stage descriptions,high,Specific institution and exact dates omitted
+M05,middle-lower,Work Experience,Employment history,Vertical timeline with colored nodes and aligned role/company descriptions,high,Employer names and exact dates omitted
+M06,lower-middle,Software Skills,Design software familiarity,Four colored circular ring indicators with software abbreviations,high,No scale or numerical proficiency values visible
+M07,lower,Language,Language proficiency,Two language labels with horizontal filled bars,high,No scale or proficiency framework visible
+M08,bottom,Interests,Personal interest categories,Four illustrated icons with labels for travel cooking games and music,high,Record visible categories only
