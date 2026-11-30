@@ -1,0 +1,12 @@
+module_id,visual_position,visible_heading_or_topic,content_role,visible_visual_elements,confidence,notes
+M01,top-left,妙方止咳 / Prescription Of Relieving cough,Main theme,Large Chinese title and English subtitle,high,English wording is transcribed as visible
+M02,top-right,Herbal ingredients and formula,Herb catalog,Seven circular herb illustrations and Chinese labels,medium,Some names appear legible as 桔梗 荆芥 紫菀 百部 白前 陈皮 甘草; confirm against high-resolution original
+M03,upper-left,止咳散创始人,Historical/context panel,Scroll or manuscript illustration and explanatory text,medium,Small body text not legible
+M04,upper-middle,Human figures and cough-related context,Explanatory illustration,Four human figures with small herb-like icon,low,Exact meaning of action sequence uncertain
+M05,left-middle,咳嗽季节统计,Quantitative auxiliary panel,Four bars and labels 春夏秋冬,high,Bar values scale units and source not legible
+M06,center,Face and respiratory discomfort,Main illustration,Large stylized face with nasal discharge and symptom marks,high,Visual depiction only; not clinical diagnostic evidence
+M07,left-middle-lower,辨证论治,Symptom classification,Repeated side-profile character illustrations with text blocks,high,Exact syndrome names and descriptions unreadable
+M08,center-lower,Respiratory system,Anatomical explanatory panel,Lungs trachea bronchi and numbered callout lines,high,Numbered labels visible; exact text partly illegible
+M09,right-middle,加 减 裁 采 穿 合 化,Method or formula adjustment hints,Vertical sequence of pink circular icons and single-character labels,medium,Exact words and intended meanings require source verification
+M10,bottom-left,为什么会咳嗽,Cause explanation,Text block and lung illustration,high,Small text not legible
+M11,bottom-right,受细菌的感染,Infection explanation,Text block with stylized microorganism illustrations,high,Microorganism identities not determinable
