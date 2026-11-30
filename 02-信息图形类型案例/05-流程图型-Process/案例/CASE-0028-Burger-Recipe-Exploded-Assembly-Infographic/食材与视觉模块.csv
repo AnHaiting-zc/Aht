@@ -1,0 +1,13 @@
+item_id,item_name_english,item_name_chinese,quantity_in_text,visible_in_illustration,role,confidence,notes
+I01,Small brown onion,小棕洋葱,1/2,yes,Ingredient for mince mixture,high,Text says finely chopped
+I02,Garlic clove,大蒜,1/2,yes,Ingredient for mince mixture,high,Text says crushed
+I03,Minced beef,牛肉末,500g,yes,Main patty ingredient,high,Image wording is 'mince beef'
+I04,Salt,盐,unspecified,yes,Seasoning,high,No amount stated
+I05,Pepper,胡椒,unspecified,yes,Seasoning,high,No amount stated
+I06,Worcestershire sauce,伍斯特酱,1 teaspoon,yes,Seasoning,high,Text says 1 teaspoon
+I07,Cheese,芝士片,one slice on each side,yes,Assembly layer,high,No type specified
+I08,Burger buns,汉堡面包,unspecified,yes,Serving / assembly,high,Quantity not specified
+I09,Tomato,番茄,unspecified,yes,Visible exploded-burger layer,medium,Not specified in the six written steps
+I10,Lettuce,生菜,unspecified,yes,Visible exploded-burger layer,medium,Not specified in the six written steps
+I11,Red onion,紫洋葱,unspecified,yes,Visible exploded-burger layer,medium,Not specified in the six written steps
+I12,Burger patty,汉堡肉饼,4 patties,yes,Main prepared component,high,Four patties / four servings stated in step 4
