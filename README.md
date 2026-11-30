@@ -40,5 +40,6 @@
 - [CASE-0026｜How blockchain is bringing transparency and sustainability to the coffee industry：区块链咖啡供应链流程信息图](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0026-Blockchain-Coffee-Supply-Chain-Infographic/README.md)
 - [CASE-0027｜THE RECORD OF LIGHT: CAMERA：相机结构与摄影知识信息图](./02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0027-Camera-Exploded-View-Infographic/README.md)
 - [CASE-0028｜Burger Recipe：汉堡制作流程与爆炸分层信息图](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0028-Burger-Recipe-Exploded-Assembly-Infographic/README.md)
+- [CASE-0029｜Typographic Skyline：城市天际线式文字构成海报](./02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0029-Typographic-Skyline-Word-Cloud/README.md)
 
 每个案例尽量保存分析、结构化清单、数据字典及来源记录；第三方图片未经许可不复制入库。

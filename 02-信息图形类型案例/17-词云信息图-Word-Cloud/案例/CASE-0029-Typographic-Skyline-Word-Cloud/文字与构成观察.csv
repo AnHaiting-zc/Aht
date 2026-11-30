@@ -1,0 +1,13 @@
+unit_id,unit_type,visible_text_or_feature,visual_attributes,spatial_role,confidence,notes
+U01,text_fragment,ENTREPRENEUR,"Large uppercase; purple/lavender; vertical orientation",Prominent tower-like text block,medium,Partially legible in low-resolution upload
+U02,text_fragment,NETWORK,"Large uppercase; green/cyan; vertical orientation",Central building-like block,medium,Partially legible
+U03,text_fragment,DESIGN,"Large uppercase; orange; horizontal/vertical composition",Lower-right foreground word block,medium,Partially legible
+U04,text_fragment,INTEGRATED,"Dark gray; vertical orientation",Right-side tower-like text block,medium,Partially legible
+U05,text_fragment,BOOK,"Pink/red; vertical orientation",Central tall text block,medium,Partially legible
+U06,text_fragment,SOCIAL PLAN...,"Small orange/yellow text; stacked words",Upper-right text cluster,low,Full wording not reliably legible
+U07,shape_element,Yellow circle,"Solid yellow circle",Upper skyline accent,high,May read as sun-like motif; symbolic meaning not confirmed
+U08,shape_element,City skyline silhouette,"Multicolored text columns with varied heights",Main global silhouette,high,Text groups collectively form a cityscape-like contour
+U09,shape_element,Horizontal baseline,"Thin horizontal ground/reflection boundary",Separates skyline from reflection,high,Visual boundary
+U10,shape_element,Mirror reflection,"Faded mirrored text shapes",Lower portion,high,Decorative reflection; not additional information
+U11,typography,Vertical text orientation,"Predominantly vertical; some horizontal/rotated text",Across skyline,high,Creates architectural façade effect
+U12,color,Multicolor palette,"Pink, purple, yellow, orange, green, cyan, gray",Separates text units visually,high,No evidence colors encode semantic categories
