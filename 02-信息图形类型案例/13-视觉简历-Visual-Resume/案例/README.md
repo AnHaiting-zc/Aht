@@ -1,15 +1,5 @@
-# 待补充研究文档
+# 视觉简历案例
 
-## 研究目标与定义
+本目录收录以个人职业档案为核心的视觉简历案例。
 
-## 核心信息/数据关系
-
-## 方法与分析
-
-## 视觉编码与信息架构
-
-## 叙事组织与阅读路径
-
-## 案例、来源与参考资料
-
-## 修订记录
+- [CASE-0020｜Illustrated Graphic Designer Resume：插画式平面设计师视觉简历](./CASE-0020-Illustrated-Graphic-Designer-Visual-Resume/README.md)

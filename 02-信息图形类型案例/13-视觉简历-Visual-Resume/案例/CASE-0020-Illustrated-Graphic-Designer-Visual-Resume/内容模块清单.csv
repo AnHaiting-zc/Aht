@@ -1,0 +1,10 @@
+module_id,position,heading,content_role,visual_elements,confidence,privacy_note
+M01,top-left,Profile portrait,Identity anchor,Illustrated circular portrait with dual-color ring,high,No biometric or identity inference
+M02,top-right,Name and profile introduction,Professional identity,Name heading profile text and portfolio platform buttons,high,Portfolio handles omitted from structured transcription
+M03,top-middle,Abilities,Professional capability categories,Four illustrated icon-and-label units,high,Visible labels: Graphic Design; Digital Drawing; Landing Page; Logo & Branding
+M04,left-middle,Personal information,Contact/profile fields,Four mint circular icons for profile date phone location and email,high,Field types only; personal values omitted
+M05,left-lower,Software Skills,Tool proficiency,Ps Ai Id square icons and horizontal gradient bars with circular markers,high,No scale or numerical values visible
+M06,left-bottom,Education,Education history,Three institution entries with qualification and year sub-lines,high,Institution names and exact dates omitted in this archive
+M07,right-middle,Work Experience,Employment history,Large heading panel and vertical dotted timeline,high,Employer names locations and exact dates omitted
+M08,right-middle,Role and employer descriptions,Experience detail,Job titles organization labels and paragraph descriptions,high,No performance metrics visible
+M09,right-top,Decorative character illustration,Visual identity,Small back-view character illustration in green outfit,high,Decorative role

@@ -31,5 +31,6 @@
 - [CASE-0017｜When sleeping counts：睡眠健康与马来西亚睡眠状况混合型信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0017-When-Sleeping-Counts-Sleep-Health-Infographic/README.md)
 - [CASE-0018｜Human Anatomy Systems：人体解剖与器官系统图谱式信息图](./02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0018-Human-Anatomy-Systems-Infographic-Atlas/README.md)
 - [CASE-0019｜妙方止咳：传统中医止咳知识与方剂说明信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0019-Miao-Fang-Zhi-Ke-Traditional-Chinese-Medicine-Cough-Infographic/README.md)
+- [CASE-0020｜Illustrated Graphic Designer Resume：插画式平面设计师视觉简历](./02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0020-Illustrated-Graphic-Designer-Visual-Resume/README.md)
 
 每个案例尽量保存分析、结构化清单、数据字典及来源记录；第三方图片未经许可不复制入库。
