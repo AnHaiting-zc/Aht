@@ -1,0 +1,23 @@
+item_id,section,variable,category,value,unit,denominator_status,question_type_status,source_status,notes
+D01,Audience,Age distribution,<19 yrs,11.8,%,未提供,未知,图面可辨,年龄比例
+D02,Audience,Age distribution,19-25 yrs,16.2,%,未提供,未知,图面可辨,年龄比例
+D03,Audience,Age distribution,26-30 yrs,0.7,%,未提供,未知,图面可辨,年龄比例
+D04,Audience,Age distribution,31-45 yrs,33.8,%,未提供,未知,图面可辨,年龄比例
+D05,Audience,Age distribution,>45 yrs,37.5,%,未提供,未知,图面可辨,年龄比例
+D06,Hair texture,Texture categories,Straight,33.8,%,未提供,未知,图面可辨,题目含义不清：可能是受访者发质构成或偏好分布
+D07,Hair texture,Texture categories,Wavy,51.5,%,未提供,未知,图面可辨,题目含义不清
+D08,Hair texture,Texture categories,Curly,14.0,%,未提供,未知,图面可辨,题目含义不清
+D09,Hair texture,Texture categories,Coily,0.7,%,未提供,未知,图面可辨,题目含义不清
+D10,Curly hair perception,Perception,Frizzy,23.5,%,未提供,可能多选,图面可辨,六项总和超过100%
+D11,Curly hair perception,Perception,Unprofessional,14.0,%,未提供,可能多选,图面可辨,六项总和超过100%
+D12,Curly hair perception,Perception,Too much volume,10.3,%,未提供,可能多选,图面可辨,六项总和超过100%
+D13,Curly hair perception,Perception,Good volume,22.1,%,未提供,可能多选,图面可辨,六项总和超过100%
+D14,Curly hair perception,Perception,Bouncy,16.9,%,未提供,可能多选,图面可辨,六项总和超过100%
+D15,Curly hair perception,Perception,Beautiful,42.6,%,未提供,可能多选,图面可辨,六项总和超过100%
+D16,Key finding,Preference perception,Straight hair preferred,64.7,%,未提供,未知,图面可辨,认为直发比其他发质更受偏好
+D17,Key finding,Chemical straightening,Have chemically straightened or considered it,17.6,%,未提供,未知,图面可辨,图面表述为have chemically straightened or thought about chemically straightening
+D18,Key finding,Job interview,Would not wear natural hair for job interview,23.5,%,未提供,未知,图面可辨,单项态度比例
+D19,Key finding,Identity,Hair plays important role in identity,70.5,%,未提供,未知,图面可辨,单项态度比例
+D20,Key finding,Product access,Difficulty finding suitable hair-care products,17.6,%,未提供,未知,图面可辨,单项经验比例
+D21,Key finding,Insecurity,Felt insecure about hair texture,36.7,%,未提供,未知,图面可辨,单项经验比例
+D22,Market estimate,Hair straightening market,Expected valuation in 2026,861.1,million USD?,未提供,市场预测,图面可辨,图面标注$861.1 million；币种与地域市场范围未进一步说明

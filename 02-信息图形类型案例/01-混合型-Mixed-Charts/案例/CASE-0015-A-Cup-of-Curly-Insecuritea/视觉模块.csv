@@ -1,0 +1,12 @@
+module_id,visual_order,module_title,location,content_type,visual_role,visual_form
+M01,1,Title and introduction,左上,标题与导语,提出卷发不安和直发审美环境,大标题＋短段落
+M02,2,Audience,左上偏中,人口统计,展示受访者年龄分布,横向条形图
+M03,3,Hair texture and preference,右上,态度／类别数据,展示直发偏好陈述及发质类别比例,大数字＋发质图标和百分比
+M04,4,Chemical straightening,右上中,行为／意向比例,呈现化学拉直经历或意向,大数字＋短句
+M05,5,Perception of curly hair,右侧中部,态度评价,呈现六种卷发认知,横向条形图
+M06,6,Job interview,右侧偏下,职场压力,呈现面试时自然发型态度,大数字＋引线
+M07,7,Identity,右下,身份认同,呈现头发对身份的重要性,大数字＋短句
+M08,8,Market valuation,左下,市场指标,呈现2026年头发拉直市场估值,金额大数字＋说明
+M09,9,Product access and insecurity,左侧,个人经验,呈现产品获取困难与发质不安,百分比＋短句
+M10,10,Central illustration,中央,概念主视觉,用茶杯与卷发人物隐喻卷发焦虑,大型编辑插画
+M11,11,Closing statement,底部,倡议性收束,强调包容性并介绍zine与明信片系列,标题＋说明文字

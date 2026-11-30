@@ -26,5 +26,6 @@
 - [CASE-0012｜Royal Station Hotel, Forres：皇家车站酒店历史时间轴](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0012-Royal-Station-Hotel-Forres-History-Timeline/README.md)
 - [CASE-0013｜Government Secret Clearance Levels：政府机密许可等级层级信息图](./02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-0013-Government-Security-Clearance-Levels-Hierarchy/README.md)
 - [CASE-0014｜GOING BANANAS：香蕉主题编辑式信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0014-Going-Bananas-Banana-Editorial-Infographic/README.md)
+- [CASE-0015｜A cup of curly insecuritea：卷发偏见与身份认同调查信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0015-A-Cup-of-Curly-Insecuritea/README.md)
 
 每个案例尽量保存分析、结构化CSV、数据字典及来源记录；第三方图片未经许可不复制入库。
