@@ -1,10 +1,8 @@
-# 流程图型（Process）案例库
+# 流程图型案例目录
 
-本目录收录以步骤、阶段、状态变化和操作顺序为主要信息关系的信息图。
+- [CASE-0002｜Our Process曲线流程信息图](./CASE-0002-Our-Process-曲线流程信息图/README.md)
+- [CASE-0006｜Bún mọc食谱](./CASE-0006-Bun-Moc-Vietnamese-Noodle-Soup-Recipe/README.md)
+- [CASE-0026｜区块链咖啡供应链](./CASE-0026-Blockchain-Coffee-Supply-Chain-Infographic/README.md)
+- [CASE-0028｜Burger Recipe](./CASE-0028-Burger-Recipe-Exploded-Assembly-Infographic/README.md)
 
-## 标签说明
-- [流程图型定义与分析框架](../00-标签说明.md)
-
-## 案例
-- [CASE-0002｜Our Process](./CASE-0002-Our-Process-曲线流程信息图/README.md)
-- [CASE-0006｜Bún mọc：越南肉丸米粉汤制作流程信息图](./CASE-0006-Bun-Moc-Vietnamese-Noodle-Soup-Recipe/README.md)
+CASE-0002现有CSV为空占位，须待原图与来源补齐后再完成分析，不得复制其他同名案例数据填充。

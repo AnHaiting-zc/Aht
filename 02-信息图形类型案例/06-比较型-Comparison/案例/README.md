@@ -1,15 +1,5 @@
-# 待补充研究文档
+# 比较型案例目录
 
-## 研究目标与定义
+- [CASE-0003｜Adults’ wellbeing and childhood support](./CASE-0003-Adults-Wellbeing-and-Childhood-Support/README.md)
 
-## 核心信息/数据关系
-
-## 方法与分析
-
-## 视觉编码与信息架构
-
-## 叙事组织与阅读路径
-
-## 案例、来源与参考资料
-
-## 修订记录
+案例原始分析与数据文件保留；V4迁移时补充共同指标、比较对象、分母、单位、来源和唯一基础逻辑判断。
