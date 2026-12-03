@@ -28,3 +28,4 @@ Gestalt研究人如何把局部视觉元素组织成整体。它帮助检查信�
 ### 已归档视觉案例索引
 - [AD-0007｜蝴蝶与双人侧脸图底反转视觉错觉](../09-视觉叙事与隐喻架构/案例/AD-0007-Butterfly-Faces-Figure-Ground-Illusion.md)：G11图底关系为主，关联G09、G12、G03、G08。
 - [AD-0008｜《La Recta Provincia》电影海报：双人剪影与嵌套图底构成](../09-视觉叙事与隐喻架构/案例/AD-0008-La-Recta-Provincia-Film-Poster-Figure-Ground.md)：G11图底关系为主，关联G12、G01及局部G09。
+- [AD-0009｜苹果核与双人侧脸：共享轮廓的图底双重阅读](../09-视觉叙事与隐喻架构/案例/AD-0009-Apple-Core-Two-Profiles-Figure-Ground-Illusion.md)：G11图底关系为主，关联G09、G12、G03、G08。
