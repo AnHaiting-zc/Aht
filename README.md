@@ -67,3 +67,4 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 
 ## 案例更新规则
 新案例先判五类基础逻辑，再选主/辅表现标签；按V4模板保存来源、逻辑、原子数据、统计图、视觉编码、叙事与轮盘文档。历史案例按迁移台账逐步补齐，不删除旧材料。
+- [CASE-0031 Campo Pequeno Street Network Map](./02-信息图形类型案例/07-地标型-Location/案例/CASE-0031-Campo-Pequeno-Street-Network-Map/README.md)
