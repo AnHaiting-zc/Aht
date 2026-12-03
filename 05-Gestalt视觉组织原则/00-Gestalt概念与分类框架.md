@@ -30,3 +30,4 @@ Gestalt研究人如何把局部视觉元素组织成整体。它帮助检查信�
 - [AD-0008｜《La Recta Provincia》电影海报：双人剪影与嵌套图底构成](../09-视觉叙事与隐喻架构/案例/AD-0008-La-Recta-Provincia-Film-Poster-Figure-Ground.md)：G11图底关系为主，关联G12、G01及局部G09。
 - [AD-0009｜苹果核与双人侧脸：共享轮廓的图底双重阅读](../09-视觉叙事与隐喻架构/案例/AD-0009-Apple-Core-Two-Profiles-Figure-Ground-Illusion.md)：G11图底关系为主，关联G09、G12、G03、G08。
 - [AD-0010｜黑白剪影与S形负空间：抽象生物图形的图底组织](../09-视觉叙事与隐喻架构/案例/AD-0010-Black-White-Silhouette-S-Curve-Figure-Ground.md)：G11图底关系为主，关联G03、G08、G12；具体生物身份不作确定判断。
+- [AD-0011｜五圆缺口与隐含星形：Kanizsa式错觉轮廓与图底组织](../09-视觉叙事与隐喻架构/案例/AD-0011-Kanizsa-Star-Illusory-Contour-Figure-Ground.md)：G08闭合律、G11图底关系、G12良好形态为主，关联G09对称律与G03良好连续律。
