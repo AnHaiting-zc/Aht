@@ -1,0 +1,3 @@
+dataset_id,data_level,source_dataset_id,record_grain,transformation,evidence_status,source_reference,information_item,claim_text,quantitative_value,unit
+CASE0032_TEXT_L1,L1,CASE0032_IMG_L0,图面文字陈述,人工目视转录,部分可辨,用户上传图像左侧英文说明,photosynthesis,树木吸收二氧化碳并释放氧气,, 
+CASE0032_TEXT_L1,L1,CASE0032_IMG_L0,图面文字陈述,人工目视转录,部分可辨,用户上传图像左侧英文说明,particle_interception,树叶拦截或黏附空气中的悬浮颗粒,, 
