@@ -1,0 +1,18 @@
+term_id,term_en,definition_on_image,term_group,evidence_status
+T01,Apex,"An upward pointing section of a character in most cases where two slanted strokes meet.",字形部件,图面可辨识
+T02,Bar,"The horizontal stroke in characters such as A H R e and f.",字形部件,图面可辨识
+T03,Finial,"The lower portion of the lowercase g.",字形部件,图面可辨识
+T04,Open-counter,"The partially open space within a character that is open on one end.",字形部件,图面可辨识
+T05,Counter,"The partially or fully enclosed space within a character.",字形部件,图面可辨识
+T06,Ascender,"A vertical stroke that extends upwards over the x-height.",字形部件,图面可辨识
+T07,Tail,"The back, last, lower, or inferior part of a character.",字形部件,图面可辨识
+T08,Link,"A stroke that connects the top and bottom part of a two-story lowercase g.",字形部件,图面可辨识
+T09,Loop,"The lower portion of the lowercase g.",字形部件,图面可辨识
+T10,Ear,"Small stroke spreading from the bowl of a g or r.",字形部件,图面可辨识
+T11,Bowl,"A curved stroke which creates an enclosed space within a character.",字形部件,图面可辨识
+T12,Stem,"The main vertical stroke in upright characters.",字形部件,图面可辨识
+T13,Serif,"A short line added at the beginning and the end of strokes.",字形部件,图面可辨识
+T14,Shoulder,"The curved stroke of the letters h, m & n.",字形部件,图面可辨识
+T15,Descender,"The portion of a letter that extends below the baseline of a font.",字形部件,图面可辨识
+T16,x-height,"The height of lowercase letters, excluding ascenders and descenders.",参考线／字形度量,图面标题可辨识；定义文字未完整呈现
+T17,Baseline,"The line upon which most letters sit.",参考线／字形度量,图面标签可辨识；定义文字未完整呈现
