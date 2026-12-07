@@ -33,7 +33,7 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - 不编造图面未提供的数值、来源、坐标、比例或统计关系。
 - 第三方图像无转载许可时保留官方外链与版权说明，不复制原图。
 
-## 已有案例（CASE-0001—CASE-0036，全部保留）
+## 已有案例（CASE-0001—CASE-0037，全部保留）
 - [CASE-0001 Power Centers of the Fortune 500](./02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-Fortune500都市圈营收分布/README.md)
 - [CASE-0002 Our Process](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0002-Our-Process-曲线流程信息图/README.md)
 - [CASE-0003 Adults’ wellbeing and childhood support](./02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0003-Adults-Wellbeing-and-Childhood-Support/README.md)
@@ -64,6 +64,8 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - [CASE-0028 Burger Recipe](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0028-Burger-Recipe-Exploded-Assembly-Infographic/README.md)
 - [CASE-0029 Typographic Skyline](./02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0029-Typographic-Skyline-Word-Cloud/README.md)
 - [CASE-0030 German Text Form](./02-信息图形类型案例/18-文字构成型-Typographic-Composition/案例/CASE-0030-German-Text-Form-Typographic-Composition/README.md)
+
+- [CASE-0037 Anatomy of Typography｜字体结构与字形解剖信息图](./02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0037-Anatomy-of-Typography-Typeface-Structure/README.md)
 
 - [CASE-0036 Miyazaki’s Life Lessons｜宫崎骏电影作品与人生主题信息图](./02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0036-Miyazakis-Life-Lessons-Studio-Ghibli-Infographic/README.md)
 
