@@ -1,0 +1,5 @@
+module_id,dimension_es,dimension_zh,content_summary,text_completeness,visual_asset,evidence_status
+D01,DIMENSIÓN BIOLÓGICA,生物维度,身体作为有生命且具有结构与功能的有机体；涉及呼吸营养体温调节基本需求和健康习惯,较完整,阅读报纸的老人及手部照片,visible
+D02,DIMENSIÓN SOCIAL,社会维度,人与他人建立联系参与群体并在社区中发展；强调合作和共同福祉,可读,人群摄影拼贴,visible
+D03,DIMENSIÓN EMOCIONAL,情感维度,感受表达管理情绪并建立情感联系；涉及行为关系与社会互动,部分可读,人物动作与花卉拼贴,partial
+D04,DIMENSIÓN COGNITIVA,认知维度,标题可见正文仅显示开头片段,不完整,底部局部图像, cropped
