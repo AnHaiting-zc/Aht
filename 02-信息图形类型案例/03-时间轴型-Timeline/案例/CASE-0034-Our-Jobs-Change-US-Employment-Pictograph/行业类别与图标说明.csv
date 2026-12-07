@@ -1,0 +1,5 @@
+dataset_id,data_level,source_dataset_id,record_grain,transformation,evidence_status,source_reference,category_label,中文释义,图面位置,图标观察,编码说明,notes
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个行业类别,人工转录与描述,无,标签可辨；图标为视觉观察,用户上传图像顶部行业标题,Agriculture and Forestry,农业及林业,左上,树木、房屋、农田／乡村建筑意象,黑色工人符号对应的类别,图面文字可辨
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个行业类别,人工转录与描述,无,标签可辨；图标为视觉观察,用户上传图像顶部行业标题,Mining & Mfg.,采矿与制造业,上方中左,工厂／工业设施意象,红色符号所代表的其他行业之一,图面文字可辨；Mfg.为Manufacturing缩写
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个行业类别,人工转录与描述,无,标签可辨；图标为视觉观察,用户上传图像顶部行业标题,Trade and Transportation,贸易与运输,上方中部,飞机、火车、汽车、船舶等交通工具意象,红色符号所代表的其他行业之一,图面文字可辨
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个行业类别,人工转录与描述,无,标签可辨；图标为视觉观察,用户上传图像顶部行业标题,Clerical and Other Services,文职及其他服务,右上,城市建筑群意象,红色符号所代表的其他行业之一,图面文字可辨
