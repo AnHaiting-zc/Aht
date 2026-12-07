@@ -1,0 +1,9 @@
+dataset_id,data_level,source_dataset_id,record_grain,transformation,evidence_status,source_reference,year,category,symbol_color,symbol_count,symbol_unit_percent,derived_share_percent,notes
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个年份×一个汇总类别,按图面人工计数,无,图面可见；依据当前上传图片目视计数,用户上传图像；标题OUR JOBS CHANGE,1870,Agriculture and Forestry,黑色,5,10,50,图面符号数转录；每符号代表全部gainful workers的10%
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个年份×一个汇总类别,按图面人工计数,无,图面可见；依据当前上传图片目视计数,用户上传图像；标题OUR JOBS CHANGE,1870,Other illustrated industries,红色,5,10,50,其余图示行业合计；不拆分子行业
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个年份×一个汇总类别,按图面人工计数,无,图面可见；依据当前上传图片目视计数,用户上传图像；标题OUR JOBS CHANGE,1900,Agriculture and Forestry,黑色,4,10,40,图面符号数转录；每符号代表全部gainful workers的10%
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个年份×一个汇总类别,按图面人工计数,无,图面可见；依据当前上传图片目视计数,用户上传图像；标题OUR JOBS CHANGE,1900,Other illustrated industries,红色,6,10,60,其余图示行业合计；不拆分子行业
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个年份×一个汇总类别,按图面人工计数,无,图面可见；依据当前上传图片目视计数,用户上传图像；标题OUR JOBS CHANGE,1930,Agriculture and Forestry,黑色,2,10,20,图面符号数转录；每符号代表全部gainful workers的10%
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个年份×一个汇总类别,按图面人工计数,无,图面可见；依据当前上传图片目视计数,用户上传图像；标题OUR JOBS CHANGE,1930,Other illustrated industries,红色,8,10,80,其余图示行业合计；不拆分子行业
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个年份×一个汇总类别,按图面人工计数,无,图面可见；依据当前上传图片目视计数,用户上传图像；标题OUR JOBS CHANGE,1940,Agriculture and Forestry,黑色,2,10,20,图面符号数转录；每符号代表全部gainful workers的10%
+CASE0034_VIS_L1,L1,CASE0034_IMG_L0,一个年份×一个汇总类别,按图面人工计数,无,图面可见；依据当前上传图片目视计数,用户上传图像；标题OUR JOBS CHANGE,1940,Other illustrated industries,红色,8,10,80,其余图示行业合计；不拆分子行业
