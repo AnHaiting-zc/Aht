@@ -69,3 +69,4 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 新案例先判五类基础逻辑，再选主/辅表现标签；按V4模板保存来源、逻辑、原子数据、统计图、视觉编码、叙事与轮盘文档。历史案例按迁移台账逐步补齐，不删除旧材料。
 - [CASE-0031 Campo Pequeno Street Network Map](./02-信息图形类型案例/07-地标型-Location/案例/CASE-0031-Campo-Pequeno-Street-Network-Map/README.md)
 - [CASE-0032 Life is Continuing｜Tree Ecological Functions](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0032-Life-is-Continuing-Tree-Ecological-Functions/README.md)
+- [CASE-0033 Reconozcamos nuestra posición en el juego｜性别位置与社会领域差异](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0033-Reconozcamos-Nuestra-Posicion-en-el-Juego-Gender-Inequality/README.md)
