@@ -3,6 +3,7 @@
 - [CASE-0014｜GOING BANANAS：香蕉主题编辑式信息图](./CASE-0014-Going-Bananas-Banana-Editorial-Infographic/README.md)
 - [CASE-0016｜Time Management：时间管理与效率主题五模块信息图](./CASE-0016-Time-Management-Productivity-Infographic/README.md)
 - [CASE-0035｜Salmon: A Cornerstone Species：太平洋鲑鱼与依赖生态群落信息图](./CASE-0035-Salmon-A-Cornerstone-Species-Ecological-Relationships/README.md)
+- [CASE-0041｜Humana: Sus Dimensiones：人的四个维度信息图](./CASE-0041-Humana-Sus-Dimensiones/README.md)：以生物、社会、情感、认知四个并列维度组织解释性文字，黑白人物摄影与红色曲线带辅助叙事；编目型主逻辑，文本／列表型主标签，图片式交叉观察。
 
 - [CASE-0036｜Miyazaki’s Life Lessons：宫崎骏电影作品与人生主题信息图](../../15-编年编目复合型-Hybrid/案例/CASE-0036-Miyazakis-Life-Lessons-Studio-Ghibli-Infographic/README.md)：交叉参考；电影目录、主题条目和创作者资料构成列表式内容模块。
 
