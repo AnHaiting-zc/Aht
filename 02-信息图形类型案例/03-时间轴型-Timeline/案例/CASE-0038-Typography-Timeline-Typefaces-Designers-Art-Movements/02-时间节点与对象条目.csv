@@ -1,0 +1,10 @@
+record_id,time_label,object_name,object_category,visual_region,evidence_status
+R01,,Typography timeline,theme,center,clearly_visible
+R02,,Typefaces & designers,theme_scope,center,clearly_visible
+R03,,Art movements timeline,theme_scope,center,clearly_visible
+R04,,Jan Tschichold,designer,inner_ring_center_right,clearly_visible
+R05,,Typeface specimens and typographic posters,visual_examples,outer_collage,clearly_visible
+R06,,Publication and graphic-design samples,visual_examples,outer_collage,clearly_visible
+R07,,Year and decade labels (individual labels not fully legible),time_markers,black_radial_bands,partially_legible
+R08,,Art-movement names (individual labels not fully legible),art_movement,left_outer_text_and_radial_bands,partially_legible
+R09,,Typeface and designer entries (individual labels not fully legible),catalogue_entries,radial_bands,partially_legible
