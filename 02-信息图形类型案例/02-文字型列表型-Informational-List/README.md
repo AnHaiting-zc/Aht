@@ -12,8 +12,10 @@
 - [CASE-0014｜GOING BANANAS：香蕉主题编辑式信息图](./案例/CASE-0014-Going-Bananas-Banana-Editorial-Infographic/README.md)
 - [CASE-0016｜Time Management：时间管理与效率主题五模块信息图](./案例/CASE-0016-Time-Management-Productivity-Infographic/README.md)
 - [CASE-0019｜妙方止咳：传统中医止咳知识与方剂说明信息图](./案例/CASE-0019-Miao-Fang-Zhi-Ke-Traditional-Chinese-Medicine-Cough-Infographic/README.md)
+- [CASE-0035｜Salmon: A Cornerstone Species：太平洋鲑鱼与依赖生态群落信息图](./案例/CASE-0035-Salmon-A-Cornerstone-Species-Ecological-Relationships/README.md)
 
 ## 辅助标签
 - CASE-0019：医学主题说明、传统中医药主题、解剖示意、手绘插画、局部统计图。
 - CASE-0014：主题知识清单、编辑式专题。
 - CASE-0016：多模块主题说明、生产力知识清单。
+- CASE-0035：生态主题目录、物种剪影、弧形分组与关联线；连线语义待核验。
