@@ -1,0 +1,9 @@
+module_id,title_es,title_zh,content_type,content_summary,visual_asset,evidence_status
+S01,¿Qué es?,是什么,定义与作用,说明口腔卫生习惯及其益处,微笑牙齿卡通,visible
+S02,Importancia,重要性,项目清单,列出预防龋齿保持牙齿健康和改善口腔状态等作用,卡通牙齿与项目符号,visible
+S03,Partes de la boca,口腔组成,结构标注,标注牙齿牙龈舌头,口腔结构示意图,visible
+S04,Hábitos de higiene,卫生习惯,行动清单,刷牙使用牙线清洁舌头饭后漱口,牙刷牙膏牙线插画,visible
+S05,Alimentación saludable,健康饮食,建议清单,水果蔬菜乳制品水及富含钙和维生素的食物,水果蔬菜奶酪和水,visible
+S06,Cosas que debemos evitar,应避免的事项,负面清单,过多甜食汽水黏性食物吸烟和咬物品,糖果巧克力甜甜圈汽水及叉号,visible
+S07,Visita al dentista,看牙医,说明与建议,介绍牙医检查牙齿牙龈及清洁预防作用,牙医人物与牙齿卡通,visible
+S08,¡Recuerda!,记住,总结提示,强调良好口腔卫生与健康笑容,灯泡与提醒框,visible
