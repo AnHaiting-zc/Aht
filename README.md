@@ -75,6 +75,8 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 
 - [CASE-0040 Flag Catalog & Radial World｜旗帜目录与环形世界结构信息图](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0040-Flag-Catalog-Radial-World-Infographic/README.md)
 
+- [CASE-0041 Humana: Sus Dimensiones｜人的四个维度信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0041-Humana-Sus-Dimensiones/README.md)
+
 ## 案例更新规则
 新案例先判五类基础逻辑，再选主/辅表现标签；按V4模板保存来源、逻辑、原子数据、统计图、视觉编码、叙事与轮盘文档。历史案例按迁移台账逐步补齐，不删除旧材料。
 - [CASE-0031 Campo Pequeno Street Network Map](./02-信息图形类型案例/07-地标型-Location/案例/CASE-0031-Campo-Pequeno-Street-Network-Map/README.md)
