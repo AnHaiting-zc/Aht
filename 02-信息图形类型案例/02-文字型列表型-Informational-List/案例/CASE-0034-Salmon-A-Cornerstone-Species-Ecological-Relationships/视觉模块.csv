@@ -1,8 +1,0 @@
-module_id,module_name,position,visible_content,function,evidence_status
-M01,标题区,左上,Salmon；A CORNERSTONE SPECIES,建立主题与关键种概念,可辨识
-M02,鲑鱼条目区,中央竖向矩形栏,多条鱼形剪影及小字号标签,呈现鲑鱼相关条目,标签部分待核验
-M03,外围生态对象区,由左下向右上弧形展开,动物剪影与弧形色带,组织关联生态对象,对象名称待核验
-M04,关联线区,中央至外围,多条细线,建立视觉关联,语义待核验
-M05,生态说明区,右下,Pacific salmon正文及红色结论句,解释生态意义与保护议题,部分文字待核验
-M06,海洋生物膜模块,底部偏左,MARINE BIOFILM及微生物形态符号,补充微生物群落信息,标题可辨识
-M07,河岸植物模块,底部偏右,RIPARIAN PLANT LIFE及树木剪影,补充河岸植物信息,标题可辨识
