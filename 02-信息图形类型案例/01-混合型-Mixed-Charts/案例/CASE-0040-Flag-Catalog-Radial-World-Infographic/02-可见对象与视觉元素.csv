@@ -1,0 +1,10 @@
+record_id,object_type,visual_position,visible_color,label_text,evidence_status
+V001,map_like_or_terrain_like_form,left_center,green_and_cream,,partially_legible
+V002,radial_concentric_bands,center_to_right,"cream;olive;yellow;orange;red;teal",,clearly_visible
+V003,flag_symbols,center_and_outer_area,multicolor,,clearly_visible
+V004,flag_catalog_columns,bottom_left,multicolor,,clearly_visible
+V005,horizontal_color_bars,bottom_left,multicolor,,clearly_visible
+V006,legend_symbols_and_labels,right_side,multicolor,,partially_legible
+V007,3d_structural_objects,outer_arc,cream_and_metallic,,clearly_visible
+V008,small_explanatory_text,top_and_right,light_green_and_cream,,partially_legible
+V009,grid_and_route_like_lines,left_center,cream_and_gold,,clearly_visible
