@@ -65,6 +65,8 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - [CASE-0029 Typographic Skyline](./02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0029-Typographic-Skyline-Word-Cloud/README.md)
 - [CASE-0030 German Text Form](./02-信息图形类型案例/18-文字构成型-Typographic-Composition/案例/CASE-0030-German-Text-Form-Typographic-Composition/README.md)
 
+- [CASE-0036 Miyazaki’s Life Lessons｜宫崎骏电影作品与人生主题信息图](./02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0036-Miyazakis-Life-Lessons-Studio-Ghibli-Infographic/README.md)
+
 ## 案例更新规则
 新案例先判五类基础逻辑，再选主/辅表现标签；按V4模板保存来源、逻辑、原子数据、统计图、视觉编码、叙事与轮盘文档。历史案例按迁移台账逐步补齐，不删除旧材料。
 - [CASE-0031 Campo Pequeno Street Network Map](./02-信息图形类型案例/07-地标型-Location/案例/CASE-0031-Campo-Pequeno-Street-Network-Map/README.md)
