@@ -70,3 +70,4 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - [CASE-0031 Campo Pequeno Street Network Map](./02-信息图形类型案例/07-地标型-Location/案例/CASE-0031-Campo-Pequeno-Street-Network-Map/README.md)
 - [CASE-0032 Life is Continuing｜Tree Ecological Functions](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0032-Life-is-Continuing-Tree-Ecological-Functions/README.md)
 - [CASE-0033 Reconozcamos nuestra posición en el juego｜性别位置与社会领域差异](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0033-Reconozcamos-Nuestra-Posicion-en-el-Juego-Gender-Inequality/README.md)
+- [CASE-0034 Our Jobs Change｜美国就业结构变化象形图](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0034-Our-Jobs-Change-US-Employment-Pictograph/README.md)
