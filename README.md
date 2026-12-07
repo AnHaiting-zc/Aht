@@ -33,7 +33,7 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - 不编造图面未提供的数值、来源、坐标、比例或统计关系。
 - 第三方图像无转载许可时保留官方外链与版权说明，不复制原图。
 
-## 已有案例（CASE-0001—CASE-0033，全部保留）
+## 已有案例（CASE-0001—CASE-0035，全部保留）
 - [CASE-0001 Power Centers of the Fortune 500](./02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-Fortune500都市圈营收分布/README.md)
 - [CASE-0002 Our Process](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0002-Our-Process-曲线流程信息图/README.md)
 - [CASE-0003 Adults’ wellbeing and childhood support](./02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0003-Adults-Wellbeing-and-Childhood-Support/README.md)
@@ -71,3 +71,4 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - [CASE-0032 Life is Continuing｜Tree Ecological Functions](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0032-Life-is-Continuing-Tree-Ecological-Functions/README.md)
 - [CASE-0033 Reconozcamos nuestra posición en el juego｜性别位置与社会领域差异](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0033-Reconozcamos-Nuestra-Posicion-en-el-Juego-Gender-Inequality/README.md)
 - [CASE-0034 Our Jobs Change｜美国就业结构变化象形图](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0034-Our-Jobs-Change-US-Employment-Pictograph/README.md)
+- [CASE-0035 Salmon: A Cornerstone Species｜太平洋鲑鱼与依赖生态群落信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0035-Salmon-A-Cornerstone-Species-Ecological-Relationships/README.md)
