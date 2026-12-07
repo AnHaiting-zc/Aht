@@ -6,4 +6,6 @@
 
 - [CASE-0036｜Miyazaki’s Life Lessons：宫崎骏电影作品与人生主题信息图](../../15-编年编目复合型-Hybrid/案例/CASE-0036-Miyazakis-Life-Lessons-Studio-Ghibli-Infographic/README.md)：交叉参考；电影目录、主题条目和创作者资料构成列表式内容模块。
 
+- [CASE-0037｜Anatomy of Typography：字体结构与字形解剖信息图](../../12-解剖型-Anatomical/案例/CASE-0037-Anatomy-of-Typography-Typeface-Structure/README.md)：交叉参考；以字体术语名称与定义构成编目式知识条目，主要表现仍为解剖型标注图解。
+
 本目录收录以单一主题为锚点、由多个并列知识单元构成的列表型／专题型信息图。局部出现地图、柱状图或数值徽章时，仍按整图主组织逻辑确定归属。
