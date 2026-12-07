@@ -1,0 +1,11 @@
+record_id,continent_label,object_name,object_type,visual_encoding,evidence_status
+R001,Oceania,,region,blue_sector,clearly_visible
+R002,Asia,,region,orange_sector,clearly_visible
+R003,Africa,,region,green_sector,clearly_visible
+R004,America,,region,red_sector,clearly_visible
+R005,Europa,,region,pink_sector,clearly_visible
+R006,,,,country_labels_around_outer_circle,partially_legible
+R007,,,,radial_bars,clearly_visible
+R008,,,,concentric_grid_tracks,clearly_visible
+R009,,,,square_circle_diamond_cross_markers,clearly_visible
+R010,,,,central_title_and_italian_explanatory_text,partially_legible
