@@ -1,0 +1,13 @@
+record_type,name_or_label,visible_year,role_in_layout,evidence_status,notes
+publication_origin,Ian Fleming,1953,book/source origin,visible_text,Year and name are legible; book title not fully verified
+actor,Sean Connery,,actor portrait sequence,visible_text,Name legible; adjacent numbering/years need verification
+actor,George Lazenby,,actor portrait sequence,visible_text,Name legible; adjacent numbering/years need verification
+actor,Roger Moore,,actor portrait sequence,visible_text,Name legible; adjacent numbering/years need verification
+actor,Timothy Dalton,,actor portrait sequence,visible_text,Name legible; adjacent numbering/years need verification
+actor,Pierce Brosnan,,actor portrait sequence,visible_text,Name legible; adjacent numbering/years need verification
+actor,Daniel Craig,,actor portrait sequence,visible_text,Name legible; adjacent numbering/years need verification
+section,Bond en el cine,,film-related section,visible_text,Spanish text visible
+section,La saga de Daniel Craig,,actor/film-series section,visible_text,Spanish text visible
+section,El personaje,,character explanation,visible_text,Spanish text visible
+section,La personalidad,,personality/character section,visible_text,Spanish text visible
+film_titles,radial film-title entries,,circular catalog,partially_legible,Individual titles not reliably transcribed from current resolution
