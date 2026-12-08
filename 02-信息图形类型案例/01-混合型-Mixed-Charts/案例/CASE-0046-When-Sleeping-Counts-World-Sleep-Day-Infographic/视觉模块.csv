@@ -1,0 +1,8 @@
+module_id,module_name,visual_form,information_role,visual_location,notes
+SLP-01,Sleep status,pie chart,睡眠状态三分类比例,upper-left/center,47% 33% 20%; denominator and survey year unknown
+SLP-02,Sleep patterns,numeric statistic cards,睡眠时长与习惯摘要,upper-right,Multiple indicators with unclear shared denominators
+SLP-03,Reasons that hinder sleep,icon plus percentage callouts,妨碍睡眠因素比例,center-right,Four categories; source mapping and multi-select status unknown
+SLP-04,Lack of sleep leads to,text list,睡眠不足相关后果说明,left-middle red panel,Not a quantitative chart
+SLP-05,How to get a good night's sleep,icon checklist,改善睡眠建议,bottom-left blue panel,Behavior advice and avoid list
+SLP-06,Opening sleep scene,illustration,主题导入,top-left,Decorative/editorial illustration
+SLP-07,Resting person scene,illustration,情绪收束,bottom-right,Decorative/editorial illustration
