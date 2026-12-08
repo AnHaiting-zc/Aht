@@ -33,7 +33,7 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - 不编造图面未提供的数值、来源、坐标、比例或统计关系。
 - 第三方图像无转载许可时保留官方外链与版权说明，不复制原图。
 
-## 已有案例（CASE-0001—CASE-0042，全部保留）
+## 已有案例（CASE-0001—CASE-0044，全部保留）
 - [CASE-0001 Power Centers of the Fortune 500](./02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-Fortune500都市圈营收分布/README.md)
 - [CASE-0002 Our Process](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0002-Our-Process-曲线流程信息图/README.md)
 - [CASE-0003 Adults’ wellbeing and childhood support](./02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0003-Adults-Wellbeing-and-Childhood-Support/README.md)
@@ -87,3 +87,5 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - [CASE-0035 Salmon: A Cornerstone Species｜太平洋鲑鱼与依赖生态群落信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0035-Salmon-A-Cornerstone-Species-Ecological-Relationships/README.md)
 
 - [CASE-0043 The Guitar God Is No More｜报纸专题版面与编辑式信息编排](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0043-The-Guitar-God-Is-No-More-Newspaper-Editorial-Page/README.md)
+
+- [CASE-0044 Mi nombre es Bond, James Bond｜詹姆斯·邦德电影角色与演员编年信息图](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0044-Mi-Nombre-Es-Bond-James-Bond-Infographic/README.md)
