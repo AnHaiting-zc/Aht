@@ -6,3 +6,4 @@
 - [CASE-0028｜Burger Recipe](./CASE-0028-Burger-Recipe-Exploded-Assembly-Infographic/README.md)
 
 CASE-0002现有CSV为空占位，须待原图与来源补齐后再完成分析，不得复制其他同名案例数据填充。
+- [CASE-0047｜How to Create a Vision for the Post-Crisis Future](./CASE-0047-How-to-Create-a-Vision-for-the-Post-Crisis-Future/README.md)
