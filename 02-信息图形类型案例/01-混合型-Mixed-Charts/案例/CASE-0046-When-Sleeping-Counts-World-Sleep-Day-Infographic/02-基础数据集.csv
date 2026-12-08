@@ -1,0 +1,14 @@
+module_id,metric_name,metric_value,unit,category,geography,year,denominator,source_mapping,evidence_status
+SLP-01,Sleep status,47,%,Enough sleep,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-01,Sleep status,33,%,Not sure,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-01,Sleep status,20,%,Not enough sleep,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-02,Average sleep duration,6.3,hours per night,Average,Malaysians (image wording),Unknown,Unknown,Not mapped,Visible in image
+SLP-02,Recommended sleep duration,7-9,hours per night,Recommendation,Not specified,Unknown,Not applicable,Not mapped,Visible in image
+SLP-02,Trouble sleeping,9 out of 10,ratio,People having trouble sleeping,Malaysians (image wording),Unknown,Unknown,Not mapped,Visible in image
+SLP-02,Fall asleep naturally,5 in 10,ratio,People able to fall asleep naturally,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-02,Rely on media stimulus,35,%,TV radio and gadgets,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-02,Take more than 30 minutes to fall asleep,4 out of 10,ratio,Delayed sleep onset,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-03,Stress anxiety and depression,52,%,Sleep hindering factor,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-03,Unhealthy lifestyle and sleep habits,34,%,Sleep hindering factor,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-03,Ambience issues,26,%,Sleep hindering factor,Not specified,Unknown,Unknown,Not mapped,Visible in image
+SLP-03,Spending too much time on gadgets,25,%,Sleep hindering factor,Not specified,Unknown,Unknown,Not mapped,Visible in image
