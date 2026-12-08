@@ -85,3 +85,5 @@ Aht依据参考仓库 `fengbaifan/Infographic-Style-Repository` 的知识组织�
 - [CASE-0033 Reconozcamos nuestra posición en el juego｜性别位置与社会领域差异](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0033-Reconozcamos-Nuestra-Posicion-en-el-Juego-Gender-Inequality/README.md)
 - [CASE-0034 Our Jobs Change｜美国就业结构变化象形图](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0034-Our-Jobs-Change-US-Employment-Pictograph/README.md)
 - [CASE-0035 Salmon: A Cornerstone Species｜太平洋鲑鱼与依赖生态群落信息图](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0035-Salmon-A-Cornerstone-Species-Ecological-Relationships/README.md)
+
+- [CASE-0043 The Guitar God Is No More｜报纸专题版面与编辑式信息编排](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0043-The-Guitar-God-Is-No-More-Newspaper-Editorial-Page/README.md)
