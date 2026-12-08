@@ -1,0 +1,12 @@
+module_id,module_name,position,content_role,text_density,visual_asset,quantitative_data
+M01,The Daily Break,顶部左侧,栏目识别,低,细线条大字刊头,无
+M02,出版信息,顶部右侧,日期与刊物识别,低,衬线文字与小号信息,日期仅为出版元信息
+M03,The Guitar God is no more,上部中央偏左,主专题标题,低,超大衬线字体,无
+M04,主专题导语,主标题下方,概括专题切入点,中,粗体小字号文字,无
+M05,主专题插画,中央主体区域,主题识别与情绪叙事,低,黑白灰与浅蓝人物及吉他插画,无
+M06,主文正文,左侧中部,专题论述,高,窄栏衬线正文,无
+M07,How rude,右上侧栏,短内容模块,中,橙色标题块与正文,无
+M08,How nice,右侧中部,短内容模块,中,橙色标题块与正文,无
+M09,Your turn,右下侧栏,读者互动／栏目入口,低,小标题与文字,无
+M10,Want to write well,底部左侧,次级文章入口,中,标题与小图像,无
+M11,Queen gets mash notes from potatoes,底部右侧,次级文章入口,中,人物头像与标题正文,无
