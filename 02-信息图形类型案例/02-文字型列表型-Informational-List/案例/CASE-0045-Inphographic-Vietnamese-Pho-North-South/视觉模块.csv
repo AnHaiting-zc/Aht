@@ -1,0 +1,8 @@
+module_id,module_name,region,visual_form,information_role,notes
+M01,主标题,shared,display typography,主题识别,In‘pho’graphic
+M02,北部区域,NORTH,orange field + map silhouette + labels,地域与风味说明,北部面条汤底和配料标签
+M03,中央河粉碗,shared,illustrated bowl and flowing noodles,主题锚点与视觉连接,非定量示意
+M04,北部配菜图,shared/top-right,plate illustrations,配菜目录,Fried dough stick等
+M05,南部区域,SOUTH,coral field + map silhouette + labels,地域与风味说明,南部面条汤底和配料标签
+M06,南部鲜蔬配菜图,shared/bottom-left,plate illustration,配菜目录,Fresh vegetables及香草
+M07,引线标注,shared,blue dashed leader lines,对象与文字对应,局部引线密集
