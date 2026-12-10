@@ -43,8 +43,8 @@
 
 | CASE ID | 作品 / 作者 / 来源 | 图中可证实的知觉线索 | 数据关系证据 | 交叉适用原则 | 权属状态 |
 |---|---|---|---|---|---|
-| `05-CASE-0001` | [Our Process](../../02-信息图形类型案例/05-流程图型-Process/案例/CASE-0001-Our-Process/07-Gestalt分析.md)（未知作者） | 大面积暖米白背景为安静“底”，高对比朱红实圆、黑标题与人物剪影跳出为“图” | 5 阶段主序节点与引导路径 | `G03 良好连续律`、`G02 相似律` | 本地 PNG（权利待核） |
-| `07-CASE-0001` | [Power Centers of the Fortune 500](../../02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-Fortune500都市圈营收分布/07-Gestalt分析.md)（Nicolas Rapp / Fortune） | 纽约反色圆强对比立为第一前景锚点，全国灰色小点维持低对比度作为空间语境“底” | Top 15 营收领跑与全国分布对比 | `G06 连接律`、`G05 共同区域律` | 官方外链引用 |
+| `05-CASE-0001` | [Our Process](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/02-信息图形类型案例/05-流程图型-Process/案例/CASE-0001-Our-Process/07-Gestalt分析.md)（未知作者） | 大面积暖米白背景为安静“底”，高对比朱红实圆、黑标题与人物剪影跳出为“图” | 5 阶段主序节点与引导路径 | `G03 良好连续律`、`G02 相似律` | 本地 PNG（权利待核） |
+| `07-CASE-0001` | [Power Centers of the Fortune 500](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-Fortune500都市圈营收分布/07-Gestalt分析.md)（Nicolas Rapp / Fortune） | 纽约反色圆强对比立为第一前景锚点，全国灰色小点维持低对比度作为空间语境“底” | Top 15 营收领跑与全国分布对比 | `G06 连接律`、`G05 共同区域律` | 官方外链引用 |
 
 **不得**为填满表格而杜撰案例、原始图像、版权许可或实际试验结论。
 
