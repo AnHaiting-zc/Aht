@@ -43,7 +43,7 @@
 
 | CASE ID | 作品 / 作者 / 来源 | 图中可证实的知觉线索 | 数据关系证据 | 交叉适用原则 | 权属状态 |
 |---|---|---|---|---|---|
-| `07-CASE-0001` | [Power Centers of the Fortune 500](../../02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-Fortune500都市圈营收分布/07-Gestalt分析.md)（Nicolas Rapp / Fortune） | 上方纯色“比较圆区”与下方“美国地图底图区”双区物理分离、中间留通道走引线 | Top 15 都市圈营收比较与空间锚点分离 | `G06 连接律`、`G11 图底关系`、`G01 接近律` | 官方外链引用 |
+| `07-CASE-0001` | [Power Centers of the Fortune 500](https://github.com/fengbaifan/Infographic-Style-Repository/blob/main/02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-Fortune500都市圈营收分布/07-Gestalt分析.md)（Nicolas Rapp / Fortune） | 上方纯色“比较圆区”与下方“美国地图底图区”双区物理分离、中间留通道走引线 | Top 15 都市圈营收比较与空间锚点分离 | `G06 连接律`、`G11 图底关系`、`G01 接近律` | 官方外链引用 |
 
 **不得**为填满表格而杜撰案例、原始图像、版权许可或实际试验结论。
 
