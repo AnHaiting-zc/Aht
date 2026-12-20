@@ -107,4 +107,5 @@
 <text x="86" y="2015" font-size="24" fill="#222222" font-weight="400" text-anchor="start">回目与状态见基础数据集及角色明细。</text>
 <text x="86" y="2056" font-size="24" fill="#222222" font-weight="400" text-anchor="start">为定向核查样本，尚未穷尽全书。</text>
 <text x="64" y="2153" font-size="22" fill="#222222" font-weight="400" text-anchor="start">黑白线框  ·  阅读顺序 ① ② ③，证据卡可跳读</text>
+<text x="86" y="2090" font-size="22" fill="#222222">矩阵底色越深，关联数越多；以格内数字为准。</text>
 </g></svg>
