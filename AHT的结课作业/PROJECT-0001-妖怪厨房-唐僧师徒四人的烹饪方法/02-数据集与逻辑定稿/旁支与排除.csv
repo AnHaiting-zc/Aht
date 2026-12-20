@@ -1,0 +1,16 @@
+旁支ID,回目,相关角色,原文情节类型,妖怪/人物,处理类别,证据及边界（归纳）,原著链接（主）,其他回目链接
+X01,13,唐僧,生食／方式未确定,寅将军、熊山君、特处士,未纳入,三妖吃掉的是两名随从，唐僧被留下；吞食意图有，但唐僧的具体加工方式未明确。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC013%E5%9B%9E,
+X02,25,师徒四人（原表）,油锅惩罚,镇元大仙,非妖怪食品方案,因人参果树事惩治；油锅情节涉及悟空与替身，不能当作吃师徒的油炸方案。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC025%E5%9B%9E,
+X03,32、33、34、35,孙悟空；师徒泛指,蒸（第三者转述）,樵子（功曹化身）,间接证据，不重复计数,樵子以第二人称告诫悟空妖怪会囫囵蒸；33–35回已有妖怪直接提案，合并入P02。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC032%E5%9B%9E,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC033%E5%9B%9E；https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC034%E5%9B%9E；https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC035%E5%9B%9E
+X04,43,沙僧,蒸（条件式威胁）,小鼍龙,仅附录,妖怪放话若沙僧交战不敌，也要蒸吃；不作为当前已确定宴席目标。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC043%E5%9B%9E,
+X05,43,孙悟空,蒸（条件式威胁）,小鼍龙,仅附录,与表兄对话时放话如果悟空交战不敌也要一并蒸熟；不计入已确定宴席目标。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC043%E5%9B%9E,
+X06,65,孙悟空,金铙炼化,黄眉大王,奇幻处置,悟空被困于金铙，妖王欲使其化为脓血；不是饮食加工。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC065%E5%9B%9E,
+X07,72,唐僧,煮（角色自述）,孙悟空,说话者不是妖怪,煮更省柴是悟空听到蜘蛛精拟蒸后的想法；不计为蜘蛛精提出的煮法。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC072%E5%9B%9E,
+X08,75,孙悟空,阴阳二气瓶炼化,狮驼岭三魔,奇幻处置,瓶中炼化情节不是明确食用或烹饪方案。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC075%E5%9B%9E,
+X09,77,唐僧,整制慢食／宴饮,金翅大鹏,餐饮场景，做法未明确,重新捕获唐僧后提出将其藏起待闲暇再慢慢食用；没有指定新烹饪方法。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC077%E5%9B%9E,
+X10,77,唐僧,夹生吃（谣言）,金翅大鹏授意群妖,明确虚假,妖怪故意散布唐僧已被吃的传言；唐僧仍然活着。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC077%E5%9B%9E,
+X11,78、79,唐僧,煎汤作药引,白鹿精（国丈）,药用非日常饮食,国丈明确提出唐僧心肝煎汤作药引以治国王病。药用方案可单独展示，未加入饮食方法统计。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC078%E5%9B%9E,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC079%E5%9B%9E
+X12,85、86,唐僧,暂缓食用／禁食预处理,南山大王部下先锋,预处理非独立菜式,先锋提出拘留并暂不给饭，以待徒弟离开；绑树见原著，不能断定完整时长或称为清肠排毒。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC085%E5%9B%9E,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC086%E5%9B%9E
+X13,85、86,猪八戒,凑蒸（条件式威胁）,南山大王部下小妖,与P09关联，不另计,小妖放话若八戒无礼则凑蒸；85回已有蒸八戒方案。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC085%E5%9B%9E,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC086%E5%9B%9E
+X14,86,唐僧,人头假象／吃掉传言,南山大王及群妖,明确虚假,以假人头或他人头造成唐僧被吃的假象；唐僧活着被救。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC086%E5%9B%9E,
+X15,7,孙悟空,天庭处刑／八卦炉炼化,天庭、太上老君,非妖怪食品方案,属于惩罚或仙家炼化；非食用目的，不计作烧烤。,https://zh.wikisource.org/zh-hans/%E8%A5%BF%E9%81%8A%E8%A8%98/%E7%AC%AC007%E5%9B%9E,
